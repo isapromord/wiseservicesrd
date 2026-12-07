@@ -56,9 +56,9 @@
       "priceRange": "$$",
       "founder": {
         "@type": "Person",
-        "@id": "https://isapromord.github.io/howardluna/#person",
+        "@id": "https://howardluna.com/#person",
         "name": "Howard Luna",
-        "url": "https://isapromord.github.io/howardluna/",
+        "url": "https://howardluna.com/",
         "sameAs": ["https://www.linkedin.com/in/howardluna/"]
       },
       "sameAs": [
@@ -1419,8 +1419,8 @@ Cumplimiento formal Ley 5038 de Condominios y normas DGII/TSS.
 <div class="hidden p-5 mt-5 rounded-2xl bg-primary text-on-primary flex items-center gap-4 shadow-lg border border-secondary" id="form-success-banner">
 <span class="material-symbols-outlined text-secondary-fixed text-[36px] shrink-0">task_alt</span>
 <div class="flex flex-col">
-<span class="font-headline-sm text-base font-bold text-on-primary">¡Solicitud recibida con éxito!</span>
-<span class="text-xs text-surface-container-high">Un asesor senior de Wise Services RD analizará los datos de tu inmueble y te contactará en menos de 24 horas laborables vía WhatsApp y correo.</span>
+<span class="font-headline-sm text-base font-bold text-on-primary">Falta un paso: envía el mensaje en WhatsApp</span>
+<span class="text-xs text-surface-container-high">Abrimos WhatsApp con tus datos ya escritos. Pulsa Enviar para que nos lleguen y te respondemos en menos de 24 horas laborables. ¿No se abrió? <a class="underline font-bold" href="https://wa.me/18294554783" id="form-whatsapp-link" rel="noopener noreferrer" target="_blank">Abrir WhatsApp</a></span>
 </div>
 </div>
 </div>
@@ -1547,10 +1547,10 @@ Cumplimiento formal Ley 5038 de Condominios y normas DGII/TSS.
 </div>
 <!-- Footer Bottom -->
 <div class="pt-6 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-on-primary-container">
-<p class="">© 2026 Wise Services RD · Wise Services, S.R.L. · RNC 1-33-11379-1 — Dirigido por <a class="underline underline-offset-2 hover:text-on-primary transition-colors" href="https://isapromord.github.io/howardluna/" target="_blank" rel="noopener">Howard Luna</a>. Santo Domingo, República Dominicana. Diseño web: <a class="underline underline-offset-2 hover:text-on-primary transition-colors" href="https://isapromord.github.io/isapromord.com/?ref=wiseservicesrd" target="_blank" rel="noopener">ISAPromoRD</a></p>
+<p class="">© 2026 Wise Services RD · Wise Services, S.R.L. · RNC 1-33-11379-1 — Dirigido por <a class="underline underline-offset-2 hover:text-on-primary transition-colors" href="https://howardluna.com/" target="_blank" rel="noopener">Howard Luna</a>. Santo Domingo, República Dominicana. Diseño web: <a class="underline underline-offset-2 hover:text-on-primary transition-colors" href="https://isapromord.com/?ref=wiseservicesrd" target="_blank" rel="noopener">ISAPromoRD</a></p>
 <div class="flex items-center gap-6">
 <a class="hover:text-on-primary transition-colors" href="#">Términos de Servicio</a>
-<a class="hover:text-on-primary transition-colors" href="#">Política de Privacidad</a>
+<a class="hover:text-on-primary transition-colors" href="privacidad/">Política de Privacidad</a>
 <a class="hover:text-on-primary transition-colors" href="#">Administración Integral</a>
 </div>
 </div>
@@ -1727,16 +1727,30 @@ Cumplimiento formal Ley 5038 de Condominios y normas DGII/TSS.
       }
     }
 
+    // Arma un mensaje con lo que escribió el visitante y lo abre en WhatsApp
     function handleFormSubmit(type) {
+      const form = document.getElementById('form-' + type);
+      const lines = [type === 'propietario' ? 'Hola Wise Services RD, quiero una propuesta para administrar mi inmueble.' : 'Hola Wise Services RD, quiero una propuesta para nuestro edificio.'];
+      form.querySelectorAll('label[for]').forEach(label => {
+        const field = document.getElementById(label.htmlFor);
+        let value = field.value.trim();
+        if (!value) return;
+        if (field.tagName === 'SELECT') value = field.options[field.selectedIndex].text;
+        if (field.id === 'p-telefono') {
+          const code = document.getElementById('p-cod-pais');
+          value = code.options[code.selectedIndex].text + ' ' + value;
+        }
+        lines.push(label.textContent.replace(/[*:]/g, '').trim() + ': ' + value);
+      });
+      const checked = [...form.querySelectorAll('input[type=checkbox]:checked')].map(c => c.value);
+      if (checked.length) lines.push((type === 'propietario' ? 'Servicios: ' : 'Áreas comunes: ') + checked.join(', '));
+      const url = 'https://wa.me/18294554783?text=' + encodeURIComponent(lines.join('\n'));
+      if (window.gtag) window.gtag('event', 'generate_lead', { form: type });
+      window.open(url, '_blank', 'noopener');
+      document.getElementById('form-whatsapp-link').href = url;
       const banner = document.getElementById('form-success-banner');
-      if (banner) {
-        banner.classList.remove('hidden');
-        const activeForm = type === 'propietario' ? document.getElementById('form-propietario') : document.getElementById('form-edificio');
-        if (activeForm) activeForm.reset();
-        setTimeout(() => {
-          banner.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-        }, 100);
-      }
+      banner.classList.remove('hidden');
+      setTimeout(() => banner.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 100);
     }
 
     // 4. ANIMACIÓN DE CONTADORES NUMÉRICOS
@@ -1874,4 +1888,5 @@ Cumplimiento formal Ley 5038 de Condominios y normas DGII/TSS.
   });
 </script>
 
+<script defer src="/assets/analytics.js"></script>
 </body></html>

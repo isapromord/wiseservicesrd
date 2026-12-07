@@ -1,0 +1,33 @@
+/* Google Tag Manager + Analytics (G-KJ4H2M2B7V), sin cookies de medición en Europa.
+   Los eventos no llevan el enlace de WhatsApp, porque puede incluir datos que escribió el visitante. */
+(function () {
+  if (location.hostname !== 'wiseservicesrd.com') return;
+
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+  // Europa exige permiso previo para las cookies de medición
+  window.gtag('consent', 'default', {
+    ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+    region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU',
+      'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH']
+  });
+  window.gtag('js', new Date());
+
+  // Se carga al final para no frenar la página
+  function load() {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-W2ZLQZBM';
+    document.head.appendChild(s);
+  }
+  if (document.readyState === 'complete') load();
+  else window.addEventListener('load', load);
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var name = a.hostname === 'wa.me' ? 'whatsapp_click' : a.protocol === 'tel:' ? 'phone_click' : a.protocol === 'mailto:' ? 'email_click' : null;
+    if (name) window.gtag('event', name);
+  }, true);
+})();
