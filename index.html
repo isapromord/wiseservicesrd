@@ -488,12 +488,18 @@
     };
   </script>
 <link rel="icon" type="image/png" href="assets/brand/logo-square-192.png"><style id="mobile-type">
-/* Movil: letra legible (16px el texto, 13px minimo en etiquetas) */
+/* Movil: misma escala que isapromord.com (titulo 38-40px, texto 17-18px, minimo 14px) */
 @media (max-width:639px){
-  html body .text-\[9\.5px\], html body .text-\[10px\], html body .text-\[10\.5px\], html body .text-\[11px\], html body .text-label-caps { font-size:13px; line-height:1.4; }
-  html body .text-xs { font-size:15px; line-height:1.5; }
-  html body .text-\[13px\], html body .text-label-md { font-size:15px; line-height:1.45; }
-  html body .text-sm, html body .text-\[14px\], html body .text-body-sm, html body .text-\[15px\] { font-size:16px; line-height:1.55; }
+  html body .text-\[9\.5px\], html body .text-\[10px\], html body .text-\[10\.5px\], html body .text-\[11px\], html body .text-label-caps { font-size:14px; line-height:1.4; }
+  html body .text-xs { font-size:16px; line-height:1.5; }
+  html body .text-\[13px\], html body .text-label-md { font-size:16px; line-height:1.45; }
+  html body .text-sm, html body .text-\[14px\], html body .text-body-sm, html body .text-\[15px\], html body .text-base, html body .text-\[16px\], html body .text-body-md { font-size:17px; line-height:1.6; }
+  html body h1[class] { font-size:38px; line-height:1.08; letter-spacing:-0.035em; }
+  html body h1[class] ~ p[class] { font-size:18px; line-height:1.6; }
+  html body h2[class] { font-size:30px; line-height:1.12; letter-spacing:-0.02em; }
+  html body h3.text-lg, html body h3.text-xl, html body h3.text-headline-md, html body h3.text-2xl { font-size:22px; line-height:1.25; }
+  html body .text-lg, html body .text-\[18px\] { font-size:19px; }
+  html body main a.rounded-xl, html body main button { font-size:17px; }
   html body .truncate { white-space:normal; overflow:visible; text-overflow:clip; }
   html body input, html body select, html body textarea { font-size:16px; }
 }
