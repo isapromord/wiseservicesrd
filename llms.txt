@@ -9,7 +9,7 @@
 
 ## Servicios Principales
 1. **Administración de Apartamentos (Renta de Larga Duración / Property Management):** Auditoría e inventario inicial, depuración rigurosa de inquilinos, contratos blindados, cobro mensual y dispersión a cuentas locales o internacionales, mantenimiento con fotos y representación en asambleas.
-2. **Administración Integral de Condominios y Torres (Ley 50-38):** Gestión operativa y financiera transparente, reducción de morosidad en cuotas de mantenimiento, cumplimiento ante DGII (RNC) y TSS para personal de la torre (conserjes, seguridad), y manejo de asambleas.
+2. **Administración de Torres y Condominios (Ley 50-38)** — página: https://wiseservicesrd.com/torres/ — Gestión operativa y financiera transparente, reducción de morosidad en cuotas de mantenimiento, cumplimiento ante DGII (RNC) y TSS para personal de la torre (conserjes, seguridad), y manejo de asambleas.
 3. **Mantenimiento Preventivo y Correctivo 24/7:** Supervisión de equipos comunes críticos (planta eléctrica full, gas común, bombas de agua, ascensores, control de acceso y áreas sociales) con evidencia fotográfica.
 4. **Reportes a Propietarios:** Estados de cuenta, transferencias, facturas, actas e inspecciones enviados periódicamente. (Portal digital de clientes "Mi Condominio": en desarrollo, aún no disponible.)
 

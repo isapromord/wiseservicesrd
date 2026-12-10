@@ -30,12 +30,14 @@
 <meta name="twitter:description" content="Administración integral de apartamentos y condominios en Santo Domingo. Inquilinos depurados, cobro puntual y cumplimiento Ley 50-38.">
 <meta name="twitter:image" content="https://wiseservicesrd.com/assets/images/og-wise-services.jpg">
 
-<!-- Lenis Smooth Scroll -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.css">
-<script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
-<!-- GSAP & ScrollTrigger -->
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/assets/images/hero-poster-1600.webp" media="(min-width:641px)" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/images/hero-poster-480.webp" media="(max-width:640px)" fetchpriority="high">
+<link rel="icon" type="image/png" href="/assets/brand/logo-square-192.png">
+<link rel="stylesheet" href="/assets/site.css?v=3">
+<link rel="stylesheet" href="/assets/vendor/lenis.css">
+<script>document.documentElement.className+=' js'</script>
 
 <!-- Schema.org JSON-LD: Grafo de Entidades + OfferCatalog + FAQPage -->
 <script type="application/ld+json">
@@ -43,10 +45,16 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["LocalBusiness", "ProfessionalService"],
+      "@type": [
+        "LocalBusiness",
+        "ProfessionalService"
+      ],
       "@id": "https://wiseservicesrd.com/#organization",
       "name": "Wise Services RD",
-      "alternateName": ["Wise Services Property Management", "Wise Services República Dominicana"],
+      "alternateName": [
+        "Wise Services Property Management",
+        "Wise Services República Dominicana"
+      ],
       "description": "Empresa especializada en administración integral de apartamentos en alquiler de larga duración y gestión operativa de condominios y torres residenciales bajo la Ley 50-38 en Santo Domingo, República Dominicana.",
       "url": "https://wiseservicesrd.com/",
       "image": "https://wiseservicesrd.com/assets/images/og-wise-services.jpg",
@@ -59,10 +67,15 @@
         "@id": "https://howardluna.com/#person",
         "name": "Howard Luna",
         "url": "https://howardluna.com/",
-        "sameAs": ["https://www.linkedin.com/in/howardluna/"]
+        "sameAs": [
+          "https://www.linkedin.com/in/howardluna/"
+        ]
       },
       "sameAs": [
-        "https://www.linkedin.com/company/wiseservicesrd/", "https://www.facebook.com/wiseservicesrd/", "https://www.instagram.com/wiseservicesrd/", "https://www.tiktok.com/@wiseservicesrd"
+        "https://www.linkedin.com/company/wiseservicesrd/",
+        "https://www.facebook.com/wiseservicesrd/",
+        "https://www.instagram.com/wiseservicesrd/",
+        "https://www.tiktok.com/@wiseservicesrd"
       ],
       "legalName": "Wise Services, S.R.L.",
       "taxID": "1-33-11379-1",
@@ -71,13 +84,21 @@
       "openingHoursSpecification": [
         {
           "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
           "opens": "08:30",
           "closes": "18:00"
         },
         {
           "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Saturday"],
+          "dayOfWeek": [
+            "Saturday"
+          ],
           "opens": "09:00",
           "closes": "13:00"
         }
@@ -98,8 +119,9 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Administración Integral de Condominios y Torres (Ley 50-38)",
-              "description": "Gestión financiera transparente, reducción de morosidad, nómina y cumplimiento DGII/TSS, representación en asambleas y supervisión de personal."
+              "name": "Administración de Torres y Condominios (Ley 50-38)",
+              "description": "Gestión financiera transparente, reducción de morosidad, nómina y cumplimiento DGII/TSS, representación en asambleas y supervisión de personal.",
+              "url": "https://wiseservicesrd.com/torres/"
             }
           },
           {
@@ -126,7 +148,9 @@
       "@id": "https://wiseservicesrd.com/#website",
       "url": "https://wiseservicesrd.com/",
       "name": "Wise Services RD",
-      "publisher": { "@id": "https://wiseservicesrd.com/#organization" },
+      "publisher": {
+        "@id": "https://wiseservicesrd.com/#organization"
+      },
       "inLanguage": "es-DO"
     },
     {
@@ -178,1739 +202,255 @@
   ]
 }
 </script>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
-<style>
-    @layer base {
-      html, body { margin:0; padding:0; scroll-behavior: smooth; }
-      body { overscroll-behavior: none; }
-      main > :first-child { margin-top:0 !important; }
-      main > :last-child { margin-bottom:0 !important; }
-    }
-    
-    /* LUXURY COMMERCIAL ANIMATIONS & 3D CARD PHYSICS */
-    .pro-tilt-card {
-      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-      transform-style: preserve-3d;
-      will-change: transform;
-    }
-    .pro-tilt-card:hover {
-      box-shadow: 0 20px 40px -12px rgba(0, 18, 41, 0.18), 0 0 25px -5px rgba(224, 83, 5, 0.12) !important;
-    }
-    /* SMOOTH STAGGER REVEAL */
-    .pro-reveal {
-      opacity: 0;
-      transform: translateY(20px);
-      transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .pro-reveal.is-revealed {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* scrollbar updated */
-    @keyframes progressAnim {
-      from { width: 0%; }
-      to { width: 100%; }
-    }
-    .scenario-progress-active {
-      animation: progressAnim 5000ms linear forwards;
-    }
-  
-    
-    /* ========================================================
-       ELEVATED CINEMATIC LUXURY EFFECTS (WOW FACTOR WITHOUT THE CLUTTER)
-       ======================================================== */
-    
-    /* 1. Subtle Film Grain for depth */
-    .film-grain {
-      position: fixed; inset: -50%; z-index: 999; pointer-events: none; opacity: 0.035;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-    }
-
-    /* 2. Scroll Progress Glow Bar at very top */
-    .scroll-progress-line {
-      position: fixed; top: 0; left: 0; height: 3px; width: 100%;
-      background: linear-gradient(90deg, #ea580c, #f59e0b, #10b981);
-      transform-origin: 0 50%; transform: scaleX(0); z-index: 100;
-    }
-
-    /* 3. Luxury Glass Cards with Interactive Glow */
-    .luxury-glass-card {
-      position: relative;
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 250, 252, 0.9) 100%);
-      border: 1px solid rgba(226, 232, 240, 0.8);
-      box-shadow: 0 10px 25px -5px rgba(0, 18, 41, 0.05), 0 8px 10px -6px rgba(0, 18, 41, 0.03);
-      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-      overflow: hidden;
-    }
-    .luxury-glass-card::before {
-      content: '';
-      position: absolute; inset: 0;
-      background: radial-gradient(400px circle at var(--mouse-x, -500px) var(--mouse-y, -500px), rgba(234, 88, 12, 0.08), transparent 45%);
-      pointer-events: none;
-      opacity: 0;
-      transition: opacity 0.3s;
-    }
-    .luxury-glass-card:hover::before {
-      opacity: 1;
-    }
-    .luxury-glass-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 25px 40px -10px rgba(0, 18, 41, 0.12), 0 0 25px -5px rgba(234, 88, 12, 0.15);
-      border-color: rgba(234, 88, 12, 0.35);
-    }
-
-    /* 4. Magnetic & Glowing CTAs */
-    .glow-btn {
-      position: relative;
-      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .glow-btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 30px -5px rgba(234, 88, 12, 0.5) !important;
-    }
-
-    /* 5. Smooth Scroll-Driven Section Reveals */
-    .scroll-reveal-item {
-      opacity: 0;
-      transform: translateY(28px);
-      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-      will-change: opacity, transform;
-    }
-    .scroll-reveal-item.is-in-view {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* LUXURY VISUAL EFFECTS & ANIMATIONS */
-    @keyframes floatGlow {
-      0%, 100% { transform: translateY(0px) scale(1); }
-      50% { transform: translateY(-24px) scale(1.08); }
-    }
-    @keyframes shimmerSweep {
-      0% { transform: translateX(-150%); }
-      35%, 100% { transform: translateX(250%); }
-    }
-    .animate-float-glow {
-      animation: floatGlow 10s ease-in-out infinite;
-    }
-    .animate-float-glow-delayed {
-      animation: floatGlow 13s ease-in-out 3s infinite;
-    }
-    .shimmer-sweep {
-      position: relative;
-      overflow: hidden;
-    }
-    .shimmer-sweep::after {
-      content: '';
-      position: absolute;
-      top: -50%;
-      left: -50%;
-      width: 200%;
-      height: 200%;
-      background: linear-gradient(60deg, transparent 35%, rgba(255, 255, 255, 0.35) 50%, transparent 65%);
-      transform: translateX(-150%);
-      animation: shimmerSweep 4s infinite;
-      pointer-events: none;
-    }
-    .reveal-init { opacity: 1; transition: transform 0.4s ease; }
-    .reveal-init.revealed {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    .luxury-card {
-      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease;
-    }
-    .luxury-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 20px 35px -10px rgba(15, 39, 68, 0.12), 0 0 25px -5px rgba(234, 88, 12, 0.1);
-    }
-    .range-slider-thumb::-webkit-slider-thumb {
-      appearance: none;
-      width: 26px;
-      height: 26px;
-      border-radius: 50%;
-      background: #ea580c;
-      border: 3px solid #ffffff;
-      box-shadow: 0 4px 12px rgba(234, 88, 12, 0.5);
-      cursor: pointer;
-      transition: transform 0.15s ease;
-    }
-    .range-slider-thumb::-webkit-slider-thumb:hover {
-      transform: scale(1.18);
-    }
-
-  
-    .material-symbols-outlined {
-      font-family: 'Material Symbols Outlined' !important;
-      font-weight: normal;
-      font-style: normal;
-      font-size: 22px;
-      line-height: 1;
-      display: inline-block;
-      white-space: nowrap;
-      word-wrap: normal;
-      direction: ltr;
-      -webkit-font-feature-settings: 'liga';
-      font-feature-settings: 'liga';
-      -webkit-font-smoothing: antialiased;
-      vertical-align: middle;
-    }
-
-    /* MODERN CUSTOM SCROLLBAR */
-    ::-webkit-scrollbar {
-      width: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #f1f5f9;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #94a3b8;
-      border-radius: 4px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #64748b;
-    }
-
-    /* VISIBILITY GUARANTEE: NEVER HIDE CONTENT */
-    .reveal-init {
-      opacity: 1 !important;
-      transform: none !important;
-    }
-
-  </style>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<script id="tailwind-config">
-    tailwind.config = {
-      darkMode: "class",
-      theme: {
-        extend: {
-          colors: {
-            "error-container": "#ffdad6",
-            "error": "#ba1a1a",
-            "surface-dim": "#d2d9f4",
-            "tertiary-container": "#392100",
-            "inverse-primary": "#b2c8ed",
-            "surface-bright": "#faf8ff",
-            "primary-fixed": "#d4e3ff",
-            "on-primary-fixed": "#021c39",
-            "surface-variant": "#dae2fd",
-            "primary-fixed-dim": "#b2c8ed",
-            "surface": "#faf8ff",
-            "surface-container-lowest": "#ffffff",
-            "on-primary": "#ffffff",
-            "tertiary-fixed-dim": "#ffb95f",
-            "primary": "#001229",
-            "on-secondary-fixed": "#370e00",
-            "inverse-surface": "#283044",
-            "on-tertiary": "#ffffff",
-            "on-tertiary-fixed-variant": "#653e00",
-            "surface-container-highest": "#dae2fd",
-            "secondary-fixed": "#ffdbce",
-            "on-secondary-container": "#571a00",
-            "surface-container-high": "#e2e7ff",
-            "outline": "#74777e",
-            "secondary": "#a73a00",
-            "on-surface-variant": "#44474d",
-            "tertiary-fixed": "#ffddb8",
-            "inverse-on-surface": "#eef0ff",
-            "on-surface": "#131b2e",
-            "surface-container-low": "#f2f3ff",
-            "on-tertiary-container": "#c57e00",
-            "on-background": "#131b2e",
-            "secondary-fixed-dim": "#ffb599",
-            "tertiary": "#1d0e00",
-            "on-primary-container": "#798fb1",
-            "on-secondary-fixed-variant": "#7f2b00",
-            "primary-container": "#0f2744",
-            "surface-tint": "#4a5f7f",
-            "secondary-container": "#fd651e",
-            "on-tertiary-fixed": "#2a1700",
-            "on-primary-fixed-variant": "#324866",
-            "outline-variant": "#c4c6ce",
-            "surface-container": "#eaedff",
-            "background": "#faf8ff",
-            "on-error": "#ffffff",
-            "on-secondary": "#ffffff",
-            "on-error-container": "#93000a"
-          },
-          borderRadius: {
-            DEFAULT: "0.25rem",
-            lg: "0.5rem",
-            xl: "0.75rem",
-            full: "9999px"
-          },
-          spacing: {
-            "space-2xl": "4rem",
-            margin: "2.5rem",
-            gutter: "1.5rem",
-            "space-md": "1rem",
-            "space-xl": "2.5rem",
-            "margin-mobile": "1.25rem",
-            "space-sm": "0.5rem",
-            "space-lg": "1.5rem",
-            "gutter-mobile": "1rem",
-            "space-xs": "0.25rem"
-          },
-          fontFamily: {
-            "body-md": ["Plus Jakarta Sans"],
-            "body-lg": ["Plus Jakarta Sans"],
-            "headline-sm": ["Plus Jakarta Sans"],
-            "label-caps": ["Plus Jakarta Sans"],
-            "headline-xl-mobile": ["Plus Jakarta Sans"],
-            "display-hero": ["Plus Jakarta Sans"],
-            "body-sm": ["Plus Jakarta Sans"],
-            "display-hero-mobile": ["Plus Jakarta Sans"],
-            "label-md": ["Plus Jakarta Sans"],
-            "headline-md": ["Plus Jakarta Sans"],
-            "headline-lg": ["Plus Jakarta Sans"],
-            "headline-xl": ["Plus Jakarta Sans"],
-            "label-lg": ["Plus Jakarta Sans"]
-          },
-          fontSize: {
-            "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
-            "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
-            "headline-sm": ["18px", { lineHeight: "26px", letterSpacing: "-0.01em", fontWeight: "600" }],
-            "label-caps": ["12px", { lineHeight: "16px", letterSpacing: "0.08em", fontWeight: "700" }],
-            "headline-xl-mobile": ["28px", { lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "700" }],
-            "display-hero": ["48px", { lineHeight: "56px", letterSpacing: "-0.03em", fontWeight: "800" }],
-            "body-sm": ["14px", { lineHeight: "20px", fontWeight: "400" }],
-            "display-hero-mobile": ["34px", { lineHeight: "42px", letterSpacing: "-0.02em", fontWeight: "800" }],
-            "label-md": ["13px", { lineHeight: "18px", letterSpacing: "0.02em", fontWeight: "600" }],
-            "headline-md": ["22px", { lineHeight: "30px", letterSpacing: "-0.015em", fontWeight: "600" }],
-            "headline-lg": ["28px", { lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "700" }],
-            "headline-xl": ["36px", { lineHeight: "44px", letterSpacing: "-0.025em", fontWeight: "700" }],
-            "label-lg": ["15px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600" }]
-          }
-        }
-      }
-    };
-  </script>
-<link rel="icon" type="image/png" href="assets/brand/logo-square-192.png"><style id="mobile-type">
-/* Movil: misma escala que isapromord.com (titulo 38-40px, texto 17-18px, minimo 14px) */
-@media (max-width:639px){
-  html body .text-\[9\.5px\], html body .text-\[10px\], html body .text-\[10\.5px\], html body .text-\[11px\], html body .text-label-caps { font-size:14px; line-height:1.4; }
-  html body .text-xs { font-size:16px; line-height:1.5; }
-  html body .text-\[13px\], html body .text-label-md { font-size:16px; line-height:1.45; }
-  html body .text-sm, html body .text-\[14px\], html body .text-body-sm, html body .text-\[15px\], html body .text-base, html body .text-\[16px\], html body .text-body-md { font-size:17px; line-height:1.6; }
-  html body h1[class] { font-size:38px; line-height:1.08; letter-spacing:-0.035em; }
-  html body h1[class] ~ p[class] { font-size:18px; line-height:1.6; }
-  html body h2[class] { font-size:30px; line-height:1.12; letter-spacing:-0.02em; }
-  html body h3.text-lg, html body h3.text-xl, html body h3.text-headline-md, html body h3.text-2xl { font-size:22px; line-height:1.25; }
-  html body .text-lg, html body .text-\[18px\] { font-size:19px; }
-  html body main a.rounded-xl, html body main button { font-size:17px; }
-  html body section.py-space-2xl { padding-top:52px; padding-bottom:52px; }
-  html body footer[class] { padding-bottom:104px; }
-  html body footer .max-w-\[1280px\] { padding-left:20px; padding-right:20px; }
-  html body footer a { display:inline-block; padding-top:3px; padding-bottom:3px; }
-  html body .truncate { white-space:normal; overflow:visible; text-overflow:clip; }
-  html body input, html body select, html body textarea { font-size:16px; }
-}
-</style>
 </head>
-<body class="bg-surface font-body-md text-body-md text-on-surface">
-<div class="film-grain"></div>
-<div class="scroll-progress-line" id="progressBar"></div>
-<!-- TOPBAR PERSUASIVO & SELECTOR DE CONTACTO -->
-<header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-xl shadow-sm border-b border-slate-100">
-  <!-- TOPBAR COMPACTO Y RESPONSIVE -->
-  <div class="bg-[#001229] text-white font-label-caps text-[11px] border-b border-white/5 py-1.5 px-3 sm:px-6">
-    <div class="max-w-[1280px] mx-auto flex items-center justify-between gap-2 overflow-hidden">
-      <!-- Cobertura Exclusiva en Santo Domingo, RD -->
-      <span class="flex items-center gap-1.5 text-secondary-fixed font-semibold truncate">
-        <span class="material-symbols-outlined text-[14px] shrink-0 text-amber-400">location_on</span>
-        <span class="truncate"><span class="sm:hidden">Santo Domingo, RD</span><span class="hidden sm:inline">Administración de Inmuebles en Santo Domingo, República Dominicana</span></span>
-      </span>
-      <!-- Canales Rápidos -->
-      <div class="flex items-center gap-3 shrink-0">
-        <a class="hidden sm:flex items-center gap-1 hover:text-secondary-fixed transition-colors text-[11px]" href="https://wa.me/18294554783?text=Hola%20Wise%20Services%20RD%2C%20te%20escribo%20desde%20wiseservicesrd.com." target="_blank">
-          <span class="material-symbols-outlined text-[13px] text-green-400">chat</span>
-          <span>+1 (829) 455-4783</span>
-        </a>
-        <a class="flex items-center gap-1 text-secondary-fixed hover:text-white transition-colors text-[11px] font-bold" href="https://wa.me/18294554783?text=Hola%20Wise%20Services%20RD%2C%20te%20escribo%20desde%20wiseservicesrd.com." target="_blank">
-          <span class="material-symbols-outlined text-[13px] text-green-400">support_agent</span>
-          <span>WhatsApp 24/7</span>
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <!-- MAIN NAVBAR FLUIDO Y 100% RESPONSIVE -->
-  <div class="h-16 sm:h-20 max-w-[1280px] mx-auto px-3 sm:px-6 flex items-center justify-between gap-2">
-    <!-- Logo -->
-    <a class="flex items-center gap-2 shrink-0" href="#hero">
-      <img alt="Wise Services RD" class="h-8 sm:h-11 w-auto object-contain transition-transform hover:scale-105" src="assets/images/logo-header.png">
-    </a>
-
-    <!-- Desktop Navigation Links -->
-    <nav class="hidden lg:flex items-center gap-5 xl:gap-7">
-      <a class="text-sm font-semibold text-primary hover:text-secondary transition-colors" href="#hero">Propietarios</a>
-      <a class="text-sm font-semibold text-slate-600 hover:text-primary transition-colors" href="#realidad-rentar">Dolor vs. Paz Mental</a>
-      <a class="text-sm font-semibold text-slate-600 hover:text-primary transition-colors" href="#como-funciona">Cómo Funciona</a>
-      <a class="text-sm font-semibold text-slate-600 hover:text-primary transition-colors" href="#pacto-rendimiento">Propuesta</a>
-      <a class="text-sm font-semibold text-slate-600 hover:text-primary transition-colors" href="#servicios-catalogo">Torres & Condos</a>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><span class="progress" aria-hidden="true"></span>
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Wise Services RD, inicio"><img src="/assets/images/logo-header.png" alt="Wise Services RD" width="86" height="40"></a>
+    <nav aria-label="Principal">
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#que-hacemos">Qué hacemos</a>
+      <a href="#quien">Quién está detrás</a>
+      <a href="/torres/">Torres</a>
     </nav>
-
-    <!-- CTAs Header Adaptativos -->
-    <div class="flex items-center gap-2 sm:gap-3 shrink-0">
-      <!-- Botón Portal Clientes -->
-      <a class="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-primary font-bold text-xs sm:text-sm border border-slate-200 transition-all shrink-0 shadow-sm" href="https://wa.me/18294554783?text=Hola%20Wise%20Services%20RD%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20reportes%20a%20propietarios" target="_blank" rel="noopener noreferrer" title="Clientes: solicitar reportes">
-        <span class="material-symbols-outlined text-[16px] text-secondary">description</span>
-        <span>Clientes</span>
-      </a>
-
-      <!-- Botón Cotizar -->
-      <a class="inline-flex items-center justify-center gap-1.5 px-3 sm:px-5 py-2 sm:py-2.5 rounded-lg bg-secondary text-white font-bold text-xs sm:text-sm shadow-md hover:bg-secondary-container transition-all shrink-0" href="#cotizacion-gratis" onclick="selectQuoteTab('propietario')">
-        <span class="material-symbols-outlined text-[16px] sm:text-[18px]">calculate</span>
-        <span class="whitespace-nowrap">Cotizar</span>
-      </a>
-    </div>
+    <a class="btn btn-wa" href="https://wa.me/18294554783?text=Hola%20Howard%2C%20quiero%20informaci%C3%B3n%20para%20administrar%20mi%20apartamento." target="_blank" rel="noopener"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.275.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.115.548 4.102 1.509 5.833l-1.609 5.875 6.027-1.581c1.674.912 3.585 1.433 5.617 1.433 6.627 0 12-5.373 12-12s-5.373-12-12-12z"/>
+    </svg><span>WhatsApp</span></a>
   </div>
 </header>
-<main class="w-full pt-[85px] sm:pt-[110px] bg-surface min-h-screen overflow-x-hidden">
-<div class="flex flex-col w-full">
-<!-- HERO SECTION: FULL-BLEED VIDEO CINEMATOGRÁFICO DE FONDO -->
-<section class="relative w-full min-h-[90vh] sm:min-h-[92vh] flex items-center overflow-hidden" id="hero">
-  <!-- 1. FULL-BLEED VIDEO DE FONDO -->
-  <div class="absolute inset-0 w-full h-full overflow-hidden z-0 pointer-events-none">
-    <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="assets/images/og-wise-services.jpg" class="w-full h-full object-cover object-center scale-105 opacity-80 sm:opacity-95">
-      <source src="assets/videos/hero-drone-video.mp4" type="video/mp4">
-      <source src="assets/videos/hero-drone-video-720p.mp4" type="video/mp4">
-    </video>
+
+<main id="contenido">
+<section class="hero" id="inicio" style="padding:0">
+  <div class="hero-media">
+    <picture>
+      <source media="(max-width:640px)" srcset="/assets/images/hero-poster-480.webp">
+      <img src="/assets/images/hero-poster-1600.webp" alt="Sala de un apartamento en una torre de Santo Domingo con vista a la ciudad y al mar" width="1600" height="900" fetchpriority="high">
+    </picture>
+    <video class="hero-video" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
   </div>
-
-  <!-- 2. OVERLAYS CINEMATOGRÁFICOS DE ALTO CONTRASTE (WCAG AAA) -->
-  <!-- En móvil (<1024px): Scrim oscuro continuo garantizado por CSS inline para que la tipografía blanca sea 100% nítida y legible -->
-  <div class="block lg:hidden absolute inset-0 z-[1] pointer-events-none" style="background: linear-gradient(180deg, rgba(2, 28, 57, 0.94) 0%, rgba(2, 28, 57, 0.88) 55%, rgba(2, 28, 57, 0.97) 100%);"></div>
-  
-  <!-- En desktop (>=1024px): Gradiente cinemático de izquierda a derecha -->
-  <div class="hidden lg:block absolute inset-0 z-[1] pointer-events-none" style="background: linear-gradient(90deg, rgba(2, 28, 57, 0.98) 0%, rgba(2, 28, 57, 0.92) 42%, rgba(2, 28, 57, 0.45) 75%, rgba(2, 28, 57, 0.15) 100%);"></div>
-  
-  <!-- Viñeta suave en base para transición al contenido inferior -->
-  <div class="absolute inset-0 z-[1] pointer-events-none" style="background: linear-gradient(to top, rgba(2, 28, 57, 0.7) 0%, transparent 22%);"></div>
-
-  <!-- 3. CONTENIDO PERSUASIVO SOBRE EL VIDEO -->
-  <div class="relative z-10 max-w-[1280px] w-full mx-auto px-4 sm:px-margin py-8 sm:py-16 lg:py-24">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-      
-      <!-- Columna de Texto Persuasivo -->
-      <div class="lg:col-span-8 xl:col-span-7 flex flex-col gap-4 sm:gap-6 text-white">
-        
-        <!-- Badge de Promesa Central Glassmorphic -->
-        <div class="inline-flex items-center gap-2 self-start px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/25 text-amber-300 shadow-md">
-          <span class="material-symbols-outlined text-[16px] sm:text-[18px] text-amber-400">shield_with_heart</span>
-          <span class="text-[11px] sm:text-xs font-bold uppercase tracking-wider">Renta Sin Estrés en Santo Domingo</span>
-        </div>
-
-        <!-- Titular Emocional de Alto Impacto -->
-        <div class="flex flex-col gap-2.5 sm:gap-3">
-          <h1 class="text-2xl sm:text-4xl lg:text-5xl text-white tracking-tight font-extrabold leading-[1.2] drop-shadow-md">
-            Tu renta en tu cuenta cada mes. <br class="hidden sm:inline"><span class="text-amber-400 font-extrabold">Sin llamadas. Sin atrasos.</span>
-          </h1>
-          <p class="text-sm sm:text-base lg:text-lg text-slate-200 max-w-xl leading-relaxed font-normal pt-1 drop-shadow">
-            Inquilinos depurados, contratos blindados y mantenimiento 24/7. Cuidamos tu propiedad en Santo Domingo para que solo veas tu depósito puntual, estés en el país o en el exterior.
-          </p>
-        </div>
-
-        <!-- CTAs Principales con Ergonomía Móvil -->
-        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1 sm:pt-2">
-          <a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 sm:px-7 sm:py-4 rounded-xl bg-secondary text-white text-sm sm:text-base font-bold shadow-[0_8px_25px_rgba(234,88,12,0.45)] hover:bg-secondary-container hover:text-white transition-all font-bold shimmer-sweep glow-btn text-center" href="#cotizacion-gratis" onclick="selectQuoteTab('propietario')">
-            <span class="material-symbols-outlined text-[20px]">request_quote</span>
-            <span>Cotizar Administración</span>
-          </a>
-          <a class="inline-flex items-center justify-center gap-2 px-5 py-3 sm:px-6 sm:py-4 rounded-xl bg-white/10 backdrop-blur-md text-white text-sm sm:text-base border border-white/25 hover:bg-white/20 transition-all shadow-md font-semibold text-center" href="https://wa.me/18294554783?text=Hola,%20quisiera%20asesor%C3%ADa%20personalizada%20para%20mi%20apartamento%20en%20Santo%20Domingo" rel="noopener" target="_blank">
-            <span class="material-symbols-outlined text-[20px] text-green-400">chat</span>
-            <span>Hablar por WhatsApp</span>
-          </a>
-        </div>
-
-        <!-- 4 Garantías Clave en Grid 2x2 Móvil (Limpio, simétrico, sin colisión con botones flotantes) -->
-        <div class="pt-2 sm:pt-4 grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-3">
-          <div class="flex items-center gap-2 p-2.5 sm:p-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/15 shadow-sm">
-            <span class="material-symbols-outlined text-amber-400 text-[20px] sm:text-[22px] shrink-0">check_circle</span>
-            <div class="flex flex-col min-w-0">
-              <span class="text-[10.5px] sm:text-[11px] text-white font-bold uppercase leading-tight truncate">Garantía Cero Riesgo</span>
-              <span class="text-[9.5px] sm:text-[11px] text-slate-300 leading-tight mt-0.5 truncate sm:whitespace-normal">Si no cobras, no cobramos</span>
-            </div>
-          </div>
-
-          <div class="flex items-center gap-2 p-2.5 sm:p-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/15 shadow-sm">
-            <span class="material-symbols-outlined text-amber-400 text-[20px] sm:text-[22px] shrink-0">payments</span>
-            <div class="flex flex-col min-w-0">
-              <span class="text-[10.5px] sm:text-[11px] text-white font-bold uppercase leading-tight truncate">Cobranza Puntual</span>
-              <span class="text-[9.5px] sm:text-[11px] text-slate-300 leading-tight mt-0.5 truncate sm:whitespace-normal">Depósito directo a tu cuenta</span>
-            </div>
-          </div>
-
-          <div class="flex items-center gap-2.5 p-2.5 sm:p-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/15 shadow-sm">
-            <span class="material-symbols-outlined text-amber-400 text-[20px] sm:text-[22px] shrink-0">home_repair_service</span>
-            <div class="flex flex-col min-w-0">
-              <span class="text-[10.5px] sm:text-[11px] text-white font-bold uppercase leading-tight truncate">Técnicos 24/7</span>
-              <span class="text-[9.5px] sm:text-[11px] text-slate-300 leading-tight mt-0.5 truncate sm:whitespace-normal">Precios pactados y fotos</span>
-            </div>
-          </div>
-
-          <div class="flex items-center gap-2.5 p-2.5 sm:p-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/15 shadow-sm">
-            <span class="material-symbols-outlined text-amber-400 text-[20px] sm:text-[22px] shrink-0">groups</span>
-            <div class="flex flex-col min-w-0">
-              <span class="text-[10.5px] sm:text-[11px] text-white font-bold uppercase leading-tight truncate">Asambleas de Torre</span>
-              <span class="text-[9.5px] sm:text-[11px] text-slate-300 leading-tight mt-0.5 truncate sm:whitespace-normal">Asistencia y seguimiento</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
+  <div class="wrap">
+    <p class="kicker">Administración de apartamentos · Santo Domingo</p>
+    <h1>Alquilamos y administramos tu apartamento. <em>Tú solo recibes la renta.</em></h1>
+    <p class="lead">Buscamos al inquilino, cobramos cada mes, resolvemos las averías y te mandamos todo con fotos. Vivas aquí o fuera del país.</p>
+    <div class="actions">
+      <a class="btn btn-wa" href="https://wa.me/18294554783?text=Hola%20Howard%2C%20quiero%20informaci%C3%B3n%20para%20administrar%20mi%20apartamento." target="_blank" rel="noopener"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.275.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.115.548 4.102 1.509 5.833l-1.609 5.875 6.027-1.581c1.674.912 3.585 1.433 5.617 1.433 6.627 0 12-5.373 12-12s-5.373-12-12-12z"/>
+    </svg>Escríbeme por WhatsApp</a>
+      <a class="link-arrow" href="/torres/">¿Administras una torre completa?</a>
+    </div>
+    <div class="facts">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Alquileres de 1 año o más</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Estado de cuenta cada mes</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Respuesta en menos de 24 horas</span>
     </div>
   </div>
-
-  <!-- FADE TRANSITION AL FONDO DEL HERO HACIA EL SIGUIENTE SECTION -->
-  <div class="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-surface-container-lowest to-transparent pointer-events-none z-10"></div>
+  <a class="cue" href="#tu-mes" aria-label="Bajar a la siguiente sección"><span></span></a>
 </section>
 
-<!-- NUEVA SECCIÓN DE DOLOR VS. PAZ MENTAL ("La Realidad de Rentar en Santo Domingo") -->
-<section class="w-full py-space-2xl bg-surface-container-low reveal-init" id="realidad-rentar">
-<div class="max-w-[1280px] mx-auto px-4 sm:px-margin flex flex-col gap-space-xl">
-<div class="text-center max-w-2xl mx-auto flex flex-col items-center gap-2">
-<h2 class="font-headline-xl text-2xl sm:text-headline-xl text-primary font-bold">
-              Tu propiedad debe darte libertad, no un segundo trabajo.
-            </h2>
-<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
-              Comparativa real entre resolver averías y cobros por tu cuenta vs. delegarlo con profesionales.
-            </p>
-</div>
-<!-- COMPARATIVA LADO A LADO -->
-<div class="grid grid-cols-1 lg:grid-cols-2 gap-space-lg items-stretch">
-<!-- Lado Rojo: Gestionar por cuenta propia / corredor informal -->
-<div class="rounded-2xl bg-surface-container-lowest border-2 border-red-200/80 p-6 sm:p-8 flex flex-col justify-between shadow-sm relative overflow-hidden luxury-glass-card scroll-reveal-item">
-<div class="absolute top-0 left-0 right-0 h-2 bg-red-400"></div>
-<div class="flex flex-col gap-space-md">
-<div class="flex items-center justify-between pb-4 border-b border-surface-container">
-<div class="flex items-center gap-3">
-<div class="w-10 h-10 rounded-full bg-red-50 text-red-600 flex items-center justify-center font-bold">
-<span class="material-symbols-outlined text-[24px]">cancel</span>
-</div>
-<div>
-<h3 class="font-headline-md text-lg sm:text-headline-md font-bold text-gray-800">Gestionar por tu cuenta o con corredor informal</h3>
-</div>
-</div>
-</div>
-<ul class="flex flex-col gap-4 text-body-sm text-gray-700">
-<li class="flex items-start gap-3">
-<span class="material-symbols-outlined text-red-500 text-[20px] shrink-0 mt-0.5">warning</span>
-<span class=""><strong>Cobros atrasados y excusas interminables:</strong> Tener que pedir el dinero con pena cada mes y no saber cuándo podrás pagar tus compromisos.</span>
-</li>
-<li class="flex items-start gap-3">
-<span class="material-symbols-outlined text-red-500 text-[20px] shrink-0 mt-0.5">phone_callback</span>
-<span class=""><strong>Llamadas urgentes a deshoras:</strong> Mensajes a deshoras por goteras, cerraduras o el aire acondicionado en tu tiempo de descanso.</span>
-</li>
-<li class="flex items-start gap-3">
-<span class="material-symbols-outlined text-red-500 text-[20px] shrink-0 mt-0.5">money_off</span>
-<span class=""><strong>Cotizaciones infladas de técnicos:</strong> Pagar cotizaciones infladas a técnicos desconocidos que dejan arreglos mal hechos.</span>
-</li>
-<li class="flex items-start gap-3">
-<span class="material-symbols-outlined text-red-500 text-[20px] shrink-0 mt-0.5">domain_disabled</span>
-<span class=""><strong>Conflictos y multas de la torre:</strong> Retrasos en el pago del mantenimiento común, quejas de la junta y recargos moratorios.</span>
-</li>
-<li class="flex items-start gap-3">
-<span class="material-symbols-outlined text-red-500 text-[20px] shrink-0 mt-0.5">warning_amber</span>
-<span class=""><strong>Interrupciones constantes:</strong> Tener que pausar tus compromisos laborales o personales para atender emergencias en el inmueble.</span>
-</li>
-</ul>
-</div>
-<div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500 italic">
-<span class="">Resultado: Agotamiento, desgaste del apartamento y rentabilidad menguante.</span>
-</div>
-</div>
-<!-- Lado Azul: Con Wise Services Property Management -->
-<div class="rounded-2xl bg-surface-container-lowest border-2 border-secondary/50 p-6 sm:p-8 flex flex-col justify-between shadow-xl relative overflow-hidden luxury-glass-card scroll-reveal-item">
-<div class="absolute top-0 left-0 right-0 h-2 bg-secondary"></div>
-<div class="flex flex-col gap-space-md">
-<div class="flex items-center justify-between pb-4 border-b border-surface-container">
-<div class="flex items-center gap-3">
-<div class="w-10 h-10 rounded-full bg-secondary text-white flex items-center justify-center font-bold shadow-md">
-<span class="material-symbols-outlined text-[24px]">verified</span>
-</div>
-<div>
-<h3 class="font-headline-md text-lg sm:text-headline-md font-bold text-primary">Con Wise Services Property Management</h3>
-</div>
-</div>
-</div>
-<ul class="flex flex-col gap-4 text-body-sm text-on-surface">
-<li class="flex items-start gap-3">
-<span class="material-symbols-outlined text-green-600 text-[20px] shrink-0 mt-0.5">check_circle</span>
-<span class=""><strong class="text-primary">Cobro estricto y depósito directo:</strong> Recaudamos puntualmente y transferimos a tu cuenta bancaria con comprobante formal.</span>
-</li>
-<li class="flex items-start gap-3">
-<span class="material-symbols-outlined text-green-600 text-[20px] shrink-0 mt-0.5">check_circle</span>
-<span class=""><strong class="text-primary">Atención centralizada:</strong> Tú no recibes quejas de inquilinos. Wise Services atiende cualquier requerimiento operativo.</span>
-</li>
-<li class="flex items-start gap-3">
-<span class="material-symbols-outlined text-green-600 text-[20px] shrink-0 mt-0.5">check_circle</span>
-<span class=""><strong class="text-primary">Red propia de mantenimiento:</strong> Técnicos depurados que solucionan problemas de plomería, climatización o electricidad con reportes fotográficos.</span>
-</li>
-<li class="flex items-start gap-3">
-<span class="material-symbols-outlined text-green-600 text-[20px] shrink-0 mt-0.5">check_circle</span>
-<span class=""><strong class="text-primary">Cuota condominal al día:</strong> Pagamos el mantenimiento de la torre y damos seguimiento puntual a las asambleas de propietarios.</span>
-</li>
-<li class="flex items-start gap-3">
-<span class="material-symbols-outlined text-green-600 text-[20px] shrink-0 mt-0.5">check_circle</span>
-<span class=""><strong class="text-primary">Supervisión transparente:</strong> Estados de cuenta mensuales y reportes claros de tu inmueble.</span>
-</li>
-</ul>
-</div>
-<div class="mt-6 pt-4 border-t border-surface-container flex items-center justify-between">
-<span class="font-label-caps text-xs text-primary font-bold">Resultado: Ingresos predecibles, inmueble protegido y tranquilidad.</span>
-<a class="text-xs font-bold text-secondary flex items-center gap-1 hover:underline" href="#cotizacion-gratis">
-                  Cotizar mi plan <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
-</a>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- CÓMO FUNCIONA EN 3 PASOS SIMPLES (Claridad Absoluta) -->
-<section class="w-full py-space-2xl bg-surface reveal-init" id="como-funciona">
-<div class="max-w-[1280px] mx-auto px-4 sm:px-margin flex flex-col gap-space-xl">
-<div class="text-center max-w-2xl mx-auto flex flex-col items-center gap-2">
-<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-container text-secondary-fixed font-label-caps text-label-caps uppercase tracking-wider font-bold">
-              Proceso Transparente
-            </span>
-<h2 class="font-headline-xl text-2xl sm:text-headline-xl text-primary font-bold">
-              Tu Apartamento en Renta en 3 Simples Pasos
-            </h2>
-<p class="font-body-md text-body-md text-on-surface-variant">
-              Sin trámites burocráticos. Nosotros nos encargamos de la operación técnica, contractual y financiera.
-            </p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg relative">
-<!-- Step 1 -->
-<div class="p-6 sm:p-8 rounded-2xl bg-surface-container-lowest border border-surface-container-high shadow-md flex flex-col gap-space-md relative luxury-glass-card scroll-reveal-item group">
-<div class="w-14 h-14 rounded-2xl bg-primary text-secondary-fixed flex items-center justify-center font-bold text-xl shadow-md group-hover:scale-105 transition-transform">
-                01
-              </div>
-<div class="flex flex-col gap-2">
-<h3 class="font-headline-md text-headline-md text-primary font-bold">Entrega y Auditoría Inicial</h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
-                  Realizamos una inspección fotográfica 360° de la unidad, validamos el inventario, calculamos el canon óptimo de mercado y filtramos con rigor crediticio y contractual al inquilino ideal.
-                </p>
-</div>
-<ul class="text-xs text-on-surface flex flex-col gap-1.5 pt-2 border-t border-surface-container text-gray-600">
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span> Validación en buró de crédito RD</li>
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span> Contrato formalizado con fiador solidario</li>
-</ul>
-</div>
-<!-- Step 2 -->
-<div class="p-6 sm:p-8 rounded-2xl bg-surface-container-lowest border border-surface-container-high shadow-md flex flex-col gap-space-md relative luxury-glass-card scroll-reveal-item group">
-<div class="w-14 h-14 rounded-2xl bg-secondary text-white flex items-center justify-center font-bold text-xl shadow-md group-hover:scale-105 transition-transform">
-                02
-              </div>
-<div class="flex flex-col gap-2">
-<h3 class="font-headline-md text-headline-md text-primary font-bold">Cobro &amp; Dispersión Puntual</h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
-                  Recaudamos la renta cada mes con seguimiento puntual. Descontamos las cuotas de torre acordadas y transferimos tus fondos netos directamente a tu cuenta bancaria.
-                </p>
-</div>
-<ul class="text-xs text-on-surface flex flex-col gap-1.5 pt-2 border-t border-surface-container text-gray-600">
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span> Transferencia bancaria directa a tu cuenta</li>
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span> Estado de cuenta digital cada mes</li>
-</ul>
-</div>
-<!-- Step 3 -->
-<div class="p-6 sm:p-8 rounded-2xl bg-surface-container-lowest border border-surface-container-high shadow-md flex flex-col gap-space-md relative luxury-glass-card scroll-reveal-item group">
-<div class="w-14 h-14 rounded-2xl bg-primary text-secondary-fixed flex items-center justify-center font-bold text-xl shadow-md group-hover:scale-105 transition-transform">
-                03
-              </div>
-<div class="flex flex-col gap-2">
-<h3 class="font-headline-md text-headline-md text-primary font-bold">Cuidado Integral 360°</h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
-                  Supervisamos el buen estado físico del inmueble. Resolvemos cualquier avería con nuestra red técnica homologada y te representamos formalmente ante la administración del condominio.
-                </p>
-</div>
-<ul class="text-xs text-on-surface flex flex-col gap-1.5 pt-2 border-t border-surface-container text-gray-600">
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span> Inspecciones con reportes fotográficos HD</li>
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check_circle</span> Asistencia y voto en asambleas de la torre</li>
-</ul>
-</div>
-</div>
-<div class="flex justify-center pt-2">
-<a class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-secondary text-on-secondary font-label-lg text-label-lg shadow-md hover:bg-secondary-container transition-all" href="#cotizacion-gratis">
-<span class="">Empezar con mi apartamento hoy</span>
-<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
-</a>
-</div>
-</div>
-</section>
-<!-- MODELO DE HONORARIOS TRANSPARENTE & "PACTO DE RENDIMIENTO" -->
-<section class="w-full py-space-2xl bg-surface-container-low reveal-init" id="pacto-rendimiento">
-<div class="max-w-[1280px] mx-auto px-4 sm:px-margin">
-<div class="rounded-3xl bg-primary text-on-primary p-6 sm:p-12 shadow-2xl relative overflow-hidden">
-<!-- Decoración de fondo -->
-<div class="absolute -right-20 -bottom-20 w-96 h-96 bg-secondary/15 rounded-full blur-3xl pointer-events-none"></div>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center relative z-10">
-<div class="lg:col-span-7 flex flex-col gap-space-md">
-<h2 class="font-headline-xl text-2xl sm:text-headline-xl font-bold text-on-primary">
-                  Propuesta Clara y a la Medida de tu Inmueble
-                </h2>
-<p class="font-body-md text-surface-container-high leading-relaxed">
-                  Cada propiedad es única. Realizamos un levantamiento técnico inicial de tu unidad o edificio para evaluar su estado físico, ubicación y potencial de renta antes de presentarte un plan formal con cotización exacta.
-                </p>
-<!-- 3 Pilares del Compromiso -->
-<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
-<div class="p-4 rounded-xl bg-primary-container/80 border border-white/10 flex flex-col gap-1">
-<span class="material-symbols-outlined text-secondary-fixed text-[24px]">assignment_turned_in</span>
-<span class="font-headline-sm text-sm font-bold text-white">Levantamiento In Situ</span>
-<p class="text-xs text-surface-container-high">Inspección presencial de inventario, equipos y estado de conservación.</p>
-</div>
-<div class="p-4 rounded-xl bg-primary-container/80 border border-white/10 flex flex-col gap-1">
-<span class="material-symbols-outlined text-secondary-fixed text-[24px]">handshake</span>
-<span class="font-headline-sm text-sm font-bold text-white">Alineados a Resultados</span>
-<p class="text-xs text-surface-container-high">Si la propiedad está vacía o el inquilino no paga, no devengamos honorarios.</p>
-</div>
-<div class="p-4 rounded-xl bg-primary-container/80 border border-white/10 flex flex-col gap-1">
-<span class="material-symbols-outlined text-secondary-fixed text-[24px]">receipt_long</span>
-<span class="font-headline-sm text-sm font-bold text-white">Cuentas Claras</span>
-<p class="text-xs text-surface-container-high">Facturas comprobables de cada mantenimiento con autorización previa del dueño.</p>
-</div>
-</div>
-</div>
-<!-- Recuadro Levantamiento Técnico -->
-<div class="lg:col-span-5 bg-surface-container-lowest text-primary p-6 sm:p-8 rounded-2xl shadow-xl flex flex-col gap-space-md border border-white/20">
-<div class="flex items-center justify-between pb-3 border-b border-surface-container">
-<div>
-<span class="font-label-caps text-xs text-secondary uppercase font-bold tracking-wider">Evaluación Presencial Inicial</span>
-<h3 class="font-headline-md text-xl font-extrabold text-primary">Levantamiento & Diagnóstico</h3>
-</div>
-<span class="w-10 h-10 rounded-full bg-secondary/10 text-secondary flex items-center justify-center font-bold">
-<span class="material-symbols-outlined text-[22px]">real_estate_agent</span>
-</span>
-</div>
-<div class="flex flex-col gap-1">
-<span class="text-2xl sm:text-3xl font-extrabold text-primary">Plan a tu Medida</span>
-<span class="text-xs text-on-surface-variant font-medium">Cotización exacta tras la auditoría técnica de la unidad o torre</span>
-</div>
-<p class="text-xs text-on-surface-variant">Sin compromisos ni costos ocultos. Te entregamos un informe detallado con el canon sugerido de mercado.</p>
-<ul class="flex flex-col gap-2.5 text-xs text-on-surface">
-<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[16px]">done</span> Inspección física completa de la propiedad</li>
-<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[16px]">done</span> Análisis de rentabilidad y canon de mercado en zona</li>
-<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[16px]">done</span> Depuración y selección estricta de inquilinos</li>
-<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[16px]">done</span> Gestión integral de cobros y mantenimiento 24/7</li>
-</ul>
-<a class="w-full inline-flex items-center justify-center gap-2 py-3.5 rounded-xl bg-secondary text-on-secondary font-label-lg text-label-lg font-bold shadow-md hover:bg-secondary-container transition-all" href="#cotizacion-gratis">
-<span class="">Agendar Levantamiento<span class="hidden sm:inline"> de mi Inmueble</span></span>
-<span class="material-symbols-outlined text-[18px]">calendar_month</span>
-</a>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- SECCIÓN DUAL DE SERVICIOS (CATÁLOGO PROPIETARIOS / EDIFICIOS) -->
-<section class="w-full py-space-2xl bg-surface-container-low reveal-init" id="servicios-catalogo">
-<div class="max-w-[1280px] mx-auto px-4 sm:px-margin flex flex-col gap-space-xl">
-<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
-<div>
-<span class="font-label-caps text-label-caps text-secondary uppercase font-bold tracking-widest">
-                Portafolio Completo
-              </span>
-<h2 class="font-headline-xl text-2xl sm:text-headline-xl text-primary font-bold">
-                Soluciones Especializadas Wise RD
-              </h2>
-<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
-                Tanto para el inversionista individual con uno o varios apartamentos, como para condominios residenciales y torres completas.
-              </p>
-</div>
-<!-- Selector Tabs Dual -->
-<div class="flex bg-surface-container-highest p-1 rounded-xl">
-<button class="px-4 py-2 rounded-lg font-label-md text-label-md font-bold transition-all bg-primary text-on-primary shadow-sm" id="btn-scope-propietario" onclick="switchMainServiceScope('propietario')">
-                Unidades Individuales
-              </button>
-<button class="px-4 py-2 rounded-lg font-label-md text-label-md font-bold transition-all text-on-surface-variant hover:text-primary" id="btn-scope-edificio" onclick="switchMainServiceScope('edificio')">
-                Torres &amp; Condominios
-              </button>
-</div>
-</div>
-<!-- Scope A: PROPIETARIOS DE UNIDADES INDIVIDUALES -->
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md" id="panel-scope-propietario">
-<!-- Card 1 -->
-<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-md flex flex-col gap-space-sm border-t-4 border-secondary hover:shadow-xl transition-all">
-<div class="w-12 h-12 rounded-xl bg-secondary/10 text-secondary flex items-center justify-center">
-<span class="material-symbols-outlined text-[28px]">calendar_month</span>
-</div>
-<h3 class="font-headline-md text-lg font-bold text-primary">Renta de Larga Duración</h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant">
-                Especialistas en inquilinos a largo plazo (contratos de 1 año o más). Estabilidad de flujo, menor desgaste del inmueble y cero rotación constante.
-              </p>
-<ul class="text-body-sm text-on-surface flex flex-col gap-1.5 pt-2 border-t border-surface-container text-xs">
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check</span> Contratos formalizados con fiador</li>
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check</span> Inventario fotográfico de entrega</li>
-</ul>
-</div>
-<!-- Card 2 -->
-<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-md flex flex-col gap-space-sm border-t-4 border-secondary hover:shadow-xl transition-all">
-<div class="w-12 h-12 rounded-xl bg-secondary/10 text-secondary flex items-center justify-center">
-<span class="material-symbols-outlined text-[28px]">manage_search</span>
-</div>
-<h3 class="font-headline-md text-lg font-bold text-primary">Depuración Rigurosa</h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant">
-                Evaluación minuciosa de prospectos: historial crediticio en buró dominicano, referencias laborales y capacidad demostrable de pago.
-              </p>
-<ul class="text-body-sm text-on-surface flex flex-col gap-1.5 pt-2 border-t border-surface-container text-xs">
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check</span> Validación de solvencia comprobada</li>
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check</span> Minimización de riesgo de mora</li>
-</ul>
-</div>
-<!-- Card 3 -->
-<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-md flex flex-col gap-space-sm border-t-4 border-secondary hover:shadow-xl transition-all">
-<div class="w-12 h-12 rounded-xl bg-secondary/10 text-secondary flex items-center justify-center">
-<span class="material-symbols-outlined text-[28px]">currency_exchange</span>
-</div>
-<h3 class="font-headline-md text-lg font-bold text-primary">Gestión de Cobros &amp; Dispersión</h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant">
-                Avisos puntuales de cobro, recaudo y deducción de compromisos autorizados para transferir tu ganancia puntual cada mes.
-              </p>
-<ul class="text-body-sm text-on-surface flex flex-col gap-1.5 pt-2 border-t border-surface-container text-xs">
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check</span> Cuentas bancarias en RD o el exterior</li>
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check</span> Estado de cuenta mensual transparente</li>
-</ul>
-</div>
-<!-- Card 4 -->
-<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-md flex flex-col gap-space-sm border-t-4 border-secondary hover:shadow-xl transition-all">
-<div class="w-12 h-12 rounded-xl bg-secondary/10 text-secondary flex items-center justify-center">
-<span class="material-symbols-outlined text-[28px]">handyman</span>
-</div>
-<h3 class="font-headline-md text-lg font-bold text-primary">Mantenimiento con Fotos</h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant">
-                Equipo técnico en plomería, pintura, aires acondicionados y cerrajería. Resolvemos con aprobación previa y fotos de entrega.
-              </p>
-<ul class="text-body-sm text-on-surface flex flex-col gap-1.5 pt-2 border-t border-surface-container text-xs">
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check</span> Soporte técnico de urgencia</li>
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check</span> Preservación de plusvalía</li>
-</ul>
-</div>
-</div>
-<!-- Scope B: TORRES Y CONDOMINIOS (EDIFICIOS COMPLETOS) -->
-<div class="hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md" id="panel-scope-edificio">
-<!-- Card B1 -->
-<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-md flex flex-col gap-space-sm border-t-4 border-primary hover:shadow-xl transition-all">
-<div class="w-12 h-12 rounded-xl bg-primary-container text-secondary-fixed flex items-center justify-center">
-<span class="material-symbols-outlined text-[28px]">corporate_fare</span>
-</div>
-<h3 class="font-headline-md text-lg font-bold text-primary">Administración Operativa</h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant">
-                Supervisión in situ del personal de conserjería, seguridad y limpieza. Flota exclusiva y comunicación permanente con la junta directiva.
-              </p>
-<ul class="text-body-sm text-on-surface flex flex-col gap-1.5 pt-2 border-t border-surface-container text-xs">
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check</span> Supervisores de zona asignados</li>
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check</span> Control laboral y uniformidad</li>
-</ul>
-</div>
-<!-- Card B2 -->
-<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-md flex flex-col gap-space-sm border-t-4 border-primary hover:shadow-xl transition-all">
-<div class="w-12 h-12 rounded-xl bg-primary-container text-secondary-fixed flex items-center justify-center">
-<span class="material-symbols-outlined text-[28px]">account_balance</span>
-</div>
-<h3 class="font-headline-md text-lg font-bold text-primary">Finanzas Transparentes</h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant">
-                Cobro digital del mantenimiento, conciliaciones bancarias en cuenta del condominio y emisión de balances auditables por todos los condóminos.
-              </p>
-<ul class="text-body-sm text-on-surface flex flex-col gap-1.5 pt-2 border-t border-surface-container text-xs">
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check</span> Gestión activa de cartera en mora</li>
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check</span> Presupuesto anual y fondo de reserva</li>
-</ul>
-</div>
-<!-- Card B3 -->
-<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-md flex flex-col gap-space-sm border-t-4 border-primary hover:shadow-xl transition-all">
-<div class="w-12 h-12 rounded-xl bg-primary-container text-secondary-fixed flex items-center justify-center">
-<span class="material-symbols-outlined text-[28px]">precision_manufacturing</span>
-</div>
-<h3 class="font-headline-md text-lg font-bold text-primary">Equipos Comunes</h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant">
-                Planes calendarizados para plantas eléctricas, bombas de agua, portones vehiculares, paneles solares, piscinas y cisternas.
-              </p>
-<ul class="text-body-sm text-on-surface flex flex-col gap-1.5 pt-2 border-t border-surface-container text-xs">
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check</span> Bitácoras técnicas preventivas</li>
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check</span> Proveedores homologados</li>
-</ul>
-</div>
-<!-- Card B4 -->
-<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-md flex flex-col gap-space-sm border-t-4 border-primary hover:shadow-xl transition-all">
-<div class="w-12 h-12 rounded-xl bg-primary-container text-secondary-fixed flex items-center justify-center">
-<span class="material-symbols-outlined text-[28px]">assignment_turned_in</span>
-</div>
-<h3 class="font-headline-md text-lg font-bold text-primary">Gestión y Cumplimiento de Condominios</h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant">
-  Trámites administrativos ante la DGII (RNC), nómina TSS de conserjes y personal de torre, y coordinación de asambleas ordinarias conforme a la Ley 5038.
-</p>
-<ul class="text-body-sm text-on-surface flex flex-col gap-1.5 pt-2 border-t border-surface-container text-xs">
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check</span> Organización de asambleas y minutas</li>
-<li class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[16px]">check</span> Gestión administrativa de nómina y RNC</li>
-</ul>
-</div>
-</div>
-</div>
-</section>
-<!-- FORMULARIO DE CAPTACIÓN ÁGIL (OPTIMIZADO PARA CONVERSIÓN DE PROPIETARIOS Y EDIFICIOS) -->
-<section class="w-full py-space-2xl bg-surface-container-low" id="cotizacion-gratis">
-<div class="max-w-[1280px] mx-auto px-4 sm:px-margin">
-
-        <!-- CALCULADORA INTERACTIVA DE RENDIMIENTO Y PAZ MENTAL -->
-        <div class="w-full mb-12 p-6 sm:p-9 rounded-3xl bg-gradient-to-br from-primary via-primary-container to-primary text-on-primary shadow-2xl border border-white/15 relative overflow-hidden reveal-init">
-          <div class="absolute -right-20 -top-20 w-80 h-80 bg-secondary/20 rounded-full blur-3xl pointer-events-none"></div>
-          <div class="absolute -left-20 -bottom-20 w-80 h-80 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
-          
-          <div class="relative z-10 flex flex-col gap-6">
-            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-white/10 pb-5">
-              <div>
-                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-secondary-fixed text-xs font-bold uppercase tracking-wider mb-2">
-                  <span class="material-symbols-outlined text-[15px]">calculate</span> Simulador Financiero en Tiempo Real
-                </div>
-                <h3 class="text-2xl sm:text-3xl font-extrabold text-white">Calcula tu Rentabilidad &amp; Paz Mental</h3>
-                <p class="text-xs sm:text-sm text-surface-container-high mt-1 max-w-xl">Desliza para ver tus ingresos anuales proyectados y cuánto estrés te ahorras delegando la gestión con Wise Services.</p>
-              </div>
-              
-              <div class="bg-white/10 backdrop-blur-md px-6 py-4 rounded-2xl border border-white/20 text-center shrink-0">
-                <span class="text-[11px] text-secondary-fixed font-bold uppercase tracking-wider block">Canon Mensual</span>
-                <span class="text-3xl font-extrabold text-white" id="slider-val-display">US$ 1,500</span>
-                <span class="text-[11px] text-surface-variant block mt-0.5" id="slider-dop-display">≈ RD$ 90,000 / mes</span>
-              </div>
-            </div>
-
-            <!-- Range Slider -->
-            <div class="flex flex-col gap-2.5">
-              <div class="flex justify-between text-xs text-surface-variant font-semibold">
-                <span>US$ 500<span class="hidden sm:inline">/mes (Estudio/1H)</span></span>
-                <span>US$ 2,500<span class="hidden sm:inline">/mes (Torre Piantini)</span></span>
-                <span>US$ 5,000<span class="hidden sm:inline">/mes (Penthouse Lujo)</span></span>
-              </div>
-              <input type="range" id="rent-range-slider" min="500" max="5000" step="50" value="1500" class="w-full h-3.5 bg-white/20 rounded-lg appearance-none cursor-pointer range-slider-thumb accent-secondary">
-            </div>
-
-            <!-- Result Grid -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-2">
-              <div class="p-4 rounded-2xl bg-white/5 border border-white/10 flex flex-col">
-                <span class="text-[11px] text-surface-variant uppercase tracking-wider font-semibold">Renta Anual Proyectada</span>
-                <span class="text-2xl font-extrabold text-white mt-1" id="calc-rent-annual">US$ 18,000</span>
-                <span class="text-[10px] text-secondary-fixed mt-0.5">12 meses de flujo patrimonial</span>
-              </div>
-
-              <div class="p-4 rounded-2xl bg-white/5 border border-white/10 flex flex-col">
-                <span class="text-[11px] text-surface-variant uppercase tracking-wider font-semibold">Gestión & Respaldo</span>
-                <span class="text-2xl font-extrabold text-secondary-fixed mt-1">100% Manos Libres</span>
-                <span class="text-[10px] text-surface-container-high mt-0.5">Cotización exacta según unidad</span>
-              </div>
-
-              <div class="p-4 rounded-2xl bg-white/5 border border-white/10 flex flex-col">
-                <span class="text-[11px] text-surface-variant uppercase tracking-wider font-semibold">Neto Líquido a tu Banco</span>
-                <span class="text-2xl font-extrabold text-green-400 mt-1" id="calc-net-monthly">US$ 1,350 <span class="text-xs font-normal text-white">/mes</span></span>
-                <span class="text-[10px] text-surface-container-high mt-0.5">Transferencia bancaria mensual</span>
-              </div>
-
-              <div class="p-4 rounded-2xl bg-white/5 border border-white/10 flex flex-col">
-                <span class="text-[11px] text-surface-variant uppercase tracking-wider font-semibold">Tiempo &amp; Estrés Ahorrado</span>
-                <span class="text-2xl font-extrabold text-amber-400 mt-1" id="calc-hours-saved">~144 horas</span>
-                <span class="text-[10px] text-surface-container-high mt-0.5">Cero llamadas ni cobros</span>
-              </div>
-            </div>
-
-            <!-- CTA button within calculator -->
-            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-3 border-t border-white/10">
-              <div class="flex items-center gap-2 text-xs text-surface-container-high">
-                <span class="material-symbols-outlined text-secondary-fixed text-[18px]">verified</span>
-                <span>Incluye depuración de inquilinos, contratos formales e inspecciones periódicas.</span>
-              </div>
-              <button type="button" onclick="applyCalculatorValue()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-secondary text-on-secondary font-bold text-sm shadow-xl hover:bg-secondary-container transition-all transform hover:-translate-y-0.5 shimmer-sweep">
-                <span class="material-symbols-outlined text-[18px]">arrow_downward</span>
-                <span>Aplicar a mi formulario</span>
-              </button>
-            </div>
-          </div>
-        </div>
-
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
-<!-- Columna de Asesoría Directa -->
-<div class="lg:col-span-4 flex flex-col gap-space-md">
-<div class="inline-flex items-center gap-1.5 self-start px-3.5 py-1.5 rounded-full bg-secondary/10 border border-secondary/25 text-secondary font-label-caps text-label-caps uppercase tracking-wider font-bold">
-<span class="material-symbols-outlined text-[16px]">request_quote</span>
-<span class="">Cotización Inmediata &amp; Asesoría</span>
-</div>
-<h2 class="font-headline-xl text-2xl sm:text-headline-xl text-primary font-bold leading-tight">
-Calcula la gestión de tu propiedad o condominio en Santo Domingo
-</h2>
-<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
-Selecciona tu perfil y completa el formulario correspondiente. Nuestro equipo de administración analizará los datos de tu inmueble para enviarte una propuesta formal y personalizada en menos de 24 horas laborables.
-</p>
-<!-- Tarjeta de Confianza / Respaldo y Seguridad -->
-<div class="p-6 rounded-2xl bg-primary text-on-primary flex flex-col gap-space-sm shadow-xl border border-white/10 relative overflow-hidden">
-<div class="absolute -right-8 -bottom-8 w-32 h-32 bg-secondary/15 rounded-full blur-2xl pointer-events-none"></div>
-<div class="flex items-center gap-2 text-secondary-fixed">
-<span class="material-symbols-outlined text-[24px]">verified_user</span>
-<span class="font-label-lg text-label-lg font-bold">Garantía de Confidencialidad &amp; Respaldo</span>
-</div>
-<p class="text-xs text-surface-container-high leading-relaxed">
-Tus datos patrimoniales y condominales se custodian bajo estricta confidencialidad conforme a las normas de protección de datos en República Dominicana.
-</p>
-<div class="pt-4 flex flex-col gap-2.5 text-xs border-t border-white/10 text-surface-variant">
-<a class="flex items-center gap-2 text-secondary-fixed hover:text-white transition-colors" href="https://wa.me/18294554783?text=Hola%20Wise%20Services%20RD%2C%20te%20escribo%20desde%20wiseservicesrd.com." rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined text-[18px] text-green-400">chat</span>
-<span class="font-semibold">WhatsApp Directo: +1 (829) 455-4783</span>
-</a>
-<a class="flex items-center gap-2 text-white/90 hover:text-secondary-fixed transition-colors" href="mailto:info@wiseservicesrd.com">
-<span class="material-symbols-outlined text-[18px] text-secondary-fixed">mail</span>
-<span class="">info@wiseservicesrd.com</span>
-</a>
-<div class="flex items-center gap-2 text-[11px] text-surface-variant pt-1">
-<span class="material-symbols-outlined text-[15px] text-secondary-fixed">schedule</span>
-<span class="">Horario de atención: Lun - Vie 8:30 AM - 6:00 PM (Soporte Emergencias 24/7)</span>
-</div>
-</div>
-</div>
-<!-- Badges de Proceso Rápido -->
-<div class="grid grid-cols-2 gap-3">
-<div class="p-3.5 rounded-xl bg-surface-container-lowest border border-outline-variant/30 flex flex-col gap-1">
-<span class="material-symbols-outlined text-secondary text-[20px]">timer</span>
-<span class="font-bold text-primary text-xs">Respuesta &lt; 24h</span>
-<span class="text-[11px] text-on-surface-variant leading-tight">Vía WhatsApp o correo</span>
-</div>
-<div class="p-3.5 rounded-xl bg-surface-container-lowest border border-outline-variant/30 flex flex-col gap-1">
-<span class="material-symbols-outlined text-secondary text-[20px]">security</span>
-<span class="font-bold text-primary text-xs">Cero Compromiso</span>
-<span class="text-[11px] text-on-surface-variant leading-tight">Auditoría inicial 100% gratuita</span>
-</div>
-</div>
-</div>
-<!-- Contenedor Principal del Formulario -->
-<div class="lg:col-span-8 p-6 sm:p-10 rounded-3xl bg-surface-container-lowest shadow-2xl border border-surface-container-high relative">
-<!-- SWITCHER DE PERFIL: TAB BUTTONS ELEGANTES -->
-<div class="p-1.5 rounded-2xl bg-surface-container-low border border-outline-variant/30 flex flex-col sm:flex-row gap-2 mb-6">
-<button class="flex-1 flex items-center justify-between p-3.5 rounded-xl font-label-lg text-label-lg font-bold transition-all bg-primary text-on-primary shadow-md" id="quote-tab-propietario" onclick="selectQuoteTab('propietario')" type="button">
-<div class="flex items-center gap-2.5">
-<span class="material-symbols-outlined text-[22px] text-secondary-fixed">home_work</span>
-<div class="flex flex-col text-left">
-<span class="leading-tight text-sm sm:text-base">Propietario / Inversionista</span>
-<span class="text-[11px] font-normal text-surface-variant">Apartamentos y unidades individuales</span>
-</div>
-</div>
-<span class="hidden sm:inline-flex px-2 py-0.5 rounded-full text-[10px] font-bold bg-secondary/20 text-secondary-fixed border border-secondary/30">
-Renta sin fricción
-</span>
-</button>
-<button class="flex-1 flex items-center justify-between p-3.5 rounded-xl font-label-lg text-label-lg font-bold transition-all text-on-surface-variant hover:text-primary hover:bg-surface-container" id="quote-tab-edificio" onclick="selectQuoteTab('edificio')" type="button">
-<div class="flex items-center gap-2.5">
-<span class="material-symbols-outlined text-[22px]">corporate_fare</span>
-<div class="flex flex-col text-left">
-<span class="leading-tight text-sm sm:text-base">Junta de Vecinos / Edificio</span>
-<span class="text-[11px] font-normal text-on-surface-variant">Torres residenciales completas</span>
-</div>
-</div>
-<span class="hidden sm:inline-flex px-2 py-0.5 rounded-full text-[10px] font-bold bg-primary-container text-on-primary-container">
-Ley 5038
-</span>
-</button>
-</div>
-<!-- FORMULARIO TAB 1: PROPIETARIO / INVERSIONISTA -->
-<form class="flex flex-col gap-5" id="form-propietario" onsubmit="event.preventDefault(); handleFormSubmit('propietario');">
-<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-xs font-bold text-primary uppercase" for="p-nombre">Nombre Completo *</label>
-<input class="h-12 px-4 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary transition-all" id="p-nombre" placeholder="Ej. María Rodríguez" required="" type="text">
-</div>
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-xs font-bold text-primary uppercase" for="p-telefono">WhatsApp con Código de País *</label>
-<div class="flex gap-2">
-<select class="h-12 w-28 px-2 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 text-xs font-semibold focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary shrink-0" id="p-cod-pais">
-<option value="+1-rd">+1 (RD)</option>
-<option value="+1-usa">+1 (USA)</option>
-<option value="+34">+34 (ES)</option>
-<option value="+52">+52 (MX)</option>
-<option value="+1-can">+1 (CAN)</option>
-<option value="+other">Otro</option>
-</select>
-<input class="h-12 flex-1 px-4 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary transition-all" id="p-telefono" placeholder="(829) 000-0000" required="" type="tel">
-</div>
-</div>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-xs font-bold text-primary uppercase" for="p-email">Correo Electrónico *</label>
-<input class="h-12 px-4 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary transition-all" id="p-email" placeholder="inversiones@correo.com" required="" type="email">
-</div>
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-xs font-bold text-primary uppercase" for="p-tipo">Tipo de Inmueble *</label>
-<select class="h-12 px-3 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary transition-all text-sm" id="p-tipo" required="">
-<option value="">- Selecciona tipo de inmueble -</option>
-<option value="apartamento">Apartamento Residencial</option>
-<option value="penthouse">Penthouse</option>
-<option value="casa">Casa Independiente</option>
-<option value="edificio">Edificio / Torre Completa</option>
-<option value="comercial">Local Comercial / Oficina</option>
-</select>
-</div>
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-xs font-bold text-primary uppercase" for="p-ubicacion">Sector en Santo Domingo *</label>
-<input class="h-12 px-4 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary transition-all text-sm" id="p-ubicacion" placeholder="Ej. Piantini, Naco, Bella Vista..." required="" type="text">
-</div>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-xs font-bold text-primary uppercase" for="p-estado-unidad">Estado de la Unidad *</label>
-<select class="h-12 px-3 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary transition-all text-sm" id="p-estado-unidad" required="">
-<option value="">- Selecciona estado actual -</option>
-<option value="alquilado">Alquilado actualmente (deseo delegar cobranza y gestión)</option>
-<option value="vacio">Vacío / Listo para amueblar o rentar (buscar inquilino)</option>
-<option value="terminacion">En terminación / Entrega de constructora</option>
-</select>
-</div>
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-xs font-bold text-primary uppercase" for="p-canon">Canon Mensual Estimado (USD / DOP)</label>
-<select class="h-12 px-3 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary transition-all text-sm" id="p-canon">
-<option value="">- Rango de canon estimado -</option>
-<option value="rango-1">US$ 600 - US$ 1,000 / mes (RD$ 35,000 - 60,000)</option>
-<option value="rango-2">US$ 1,000 - US$ 1,600 / mes (RD$ 60,000 - 95,000)</option>
-<option value="rango-3">US$ 1,600 - US$ 2,500 / mes (RD$ 95,000 - 150,000)</option>
-<option value="rango-4">US$ 2,500+ / mes (Segmento Lujo)</option>
-</select>
-</div>
-</div>
-<div class="flex flex-col gap-2 pt-1">
-<span class="font-label-md text-xs font-bold text-primary uppercase">Servicios Clave que Requieres:</span>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
-<label class="flex items-center gap-2.5 p-3 rounded-xl bg-surface-container-low border border-outline-variant/30 hover:bg-surface-container cursor-pointer transition-colors">
-<input checked="" class="w-4 h-4 rounded text-secondary accent-secondary" name="servicios-prop" type="checkbox" value="Cobro y depósito">
-<span class="text-on-surface">Cobro puntual y depósito bancario a mi cuenta</span>
-</label>
-<label class="flex items-center gap-2.5 p-3 rounded-xl bg-surface-container-low border border-outline-variant/30 hover:bg-surface-container cursor-pointer transition-colors">
-<input checked="" class="w-4 h-4 rounded text-secondary accent-secondary" name="servicios-prop" type="checkbox" value="Pago de condominio">
-<span class="text-on-surface">Pago puntual de cuotas de torre, servicios y CAASD</span>
-</label>
-<label class="flex items-center gap-2.5 p-3 rounded-xl bg-surface-container-low border border-outline-variant/30 hover:bg-surface-container cursor-pointer transition-colors">
-<input checked="" class="w-4 h-4 rounded text-secondary accent-secondary" name="servicios-prop" type="checkbox" value="Mantenimiento y fotos">
-<span class="text-on-surface">Mantenimiento preventivo con reporte fotográfico</span>
-</label>
-<label class="flex items-center gap-2.5 p-3 rounded-xl bg-surface-container-low border border-outline-variant/30 hover:bg-surface-container cursor-pointer transition-colors">
-<input class="w-4 h-4 rounded text-secondary accent-secondary" name="servicios-prop" type="checkbox" value="Asistencia en asamblea">
-<span class="text-on-surface">Asistencia y seguimiento en asambleas de la torre</span>
-</label>
-</div>
-</div>
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-xs font-bold text-primary uppercase" for="p-detalles">Notas o Requerimientos Específicos:</label>
-<textarea class="p-3.5 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary transition-all resize-none text-sm" id="p-detalles" placeholder="Ej. Tengo un apartamento en Santo Domingo que deseo alquilar y delegar la cobranza mensual y el mantenimiento..." rows="2"></textarea>
-</div>
-<div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
-<div class="flex flex-col gap-1 text-xs text-on-surface-variant">
-<span class="flex items-center gap-1.5 text-green-700 font-semibold">
-<span class="material-symbols-outlined text-[16px] text-green-600">verified</span>
-Respuesta en menos de 24 horas por WhatsApp o email.
-</span>
-<span class="text-[11px] text-gray-500">Cero spam garantizado • Datos confidenciales protegidos.</span>
-</div>
-<button class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-secondary text-on-secondary font-label-lg text-label-lg font-bold shadow-lg hover:bg-secondary-container hover:text-on-secondary-container transition-all transform hover:-translate-y-0.5" type="submit">
-<span class="">Recibir Propuesta de Administración en 24h</span>
-<span class="material-symbols-outlined text-[18px]">send</span>
-</button>
-</div>
-</form>
-<!-- FORMULARIO TAB 2: JUNTA DE VECINOS / ADMINISTRACIÓN DE EDIFICIO COMPLETO -->
-<form class="hidden flex-col gap-5" id="form-edificio" onsubmit="event.preventDefault(); handleFormSubmit('edificio');">
-<div class="p-4 rounded-xl bg-primary-container/10 border border-primary/20 flex items-start gap-3">
-<span class="material-symbols-outlined text-primary text-[22px] shrink-0 mt-0.5">account_balance</span>
-<div class="text-xs text-primary leading-relaxed">
-<strong>Auditoría &amp; Gestión Profesional Ley 5038:</strong> Diseñado para directivas y juntas de vecinos que buscan erradicar la morosidad, transparentar las cuentas y mantener en óptimo funcionamiento generadores, bombas y áreas comunes.
-</div>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-xs font-bold text-primary uppercase" for="e-nombre">Nombre del Solicitante *</label>
-<input class="h-12 px-4 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary transition-all text-sm" id="e-nombre" placeholder="Ej. Lic. Carlos Méndez" required="" type="text">
-</div>
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-xs font-bold text-primary uppercase" for="e-rol">Rol en la Junta *</label>
-<select class="h-12 px-3 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary transition-all text-sm" id="e-rol" required="">
-<option value="">- Selecciona tu cargo -</option>
-<option value="presidente">Presidente(a) de Junta</option>
-<option value="tesorero">Tesorero(a)</option>
-<option value="secretario">Secretario(a)</option>
-<option value="vocal">Vocal / Miembro de Junta</option>
-<option value="propietario">Propietario condómino</option>
-</select>
-</div>
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-xs font-bold text-primary uppercase" for="e-telefono">WhatsApp Directo *</label>
-<input class="h-12 px-4 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary transition-all text-sm" id="e-telefono" placeholder="+1 (829) 000-0000" required="" type="tel">
-</div>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-xs font-bold text-primary uppercase" for="e-email">Correo Electrónico *</label>
-<input class="h-12 px-4 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary transition-all text-sm" id="e-email" placeholder="junta@condominio.com" required="" type="email">
-</div>
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-xs font-bold text-primary uppercase" for="e-edificio">Nombre de la Torre o Residencial *</label>
-<input class="h-12 px-4 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary transition-all text-sm" id="e-edificio" placeholder="Ej. Torre Titanium Real" required="" type="text">
-</div>
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-xs font-bold text-primary uppercase" for="e-zona">Sector o Zona en SD *</label>
-<input class="h-12 px-4 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary transition-all text-sm" id="e-zona" placeholder="Ej. Piantini, Evaristo Morales..." required="" type="text">
-</div>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-4 gap-4">
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-xs font-bold text-primary uppercase" for="e-apts">Total Apartamentos *</label>
-<input class="h-12 px-4 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary transition-all text-sm" id="e-apts" min="2" placeholder="Ej. 24" required="" type="number">
-</div>
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-xs font-bold text-primary uppercase" for="e-empleados">Empleados Actuales</label>
-<input class="h-12 px-4 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary transition-all text-sm" id="e-empleados" min="0" placeholder="Ej. 3 (conserjes/vigilantes)" type="number">
-</div>
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-xs font-bold text-primary uppercase" for="e-tss">¿Inscrito en la TSS?</label>
-<select class="h-12 px-3 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary transition-all text-sm" id="e-tss">
-<option value="">- Seleccionar -</option>
-<option value="si">Sí, completamente al día</option>
-<option value="proceso">En proceso de regularización</option>
-<option value="no">No / Desconocido</option>
-</select>
-</div>
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-xs font-bold text-primary uppercase" for="e-rnc">¿Cuenta con RNC activo?</label>
-<select class="h-12 px-3 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary transition-all text-sm" id="e-rnc">
-<option value="">- Seleccionar -</option>
-<option value="si">Sí, tiene RNC DGII</option>
-<option value="tramite">En trámite</option>
-<option value="no">No cuenta con RNC</option>
-</select>
-</div>
-</div>
-<!-- Checkboxes Áreas Comunes de la Torre -->
-<div class="flex flex-col gap-2 pt-1">
-<span class="font-label-md text-xs font-bold text-primary uppercase">Áreas Comunes y Servicios de la Torre:</span>
-<div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
-<label class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low border border-outline-variant/30 hover:bg-surface-container cursor-pointer transition-colors">
-<input checked="" class="w-4 h-4 rounded text-secondary accent-secondary" name="areas-comunes" type="checkbox" value="Planta Full">
-<span class="">Planta / Generador Full</span>
-</label>
-<label class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low border border-outline-variant/30 hover:bg-surface-container cursor-pointer transition-colors">
-<input checked="" class="w-4 h-4 rounded text-secondary accent-secondary" name="areas-comunes" type="checkbox" value="Gas Comun">
-<span class="">Gas Común</span>
-</label>
-<label class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low border border-outline-variant/30 hover:bg-surface-container cursor-pointer transition-colors">
-<input checked="" class="w-4 h-4 rounded text-secondary accent-secondary" name="areas-comunes" type="checkbox" value="Ascensor">
-<span class="">Ascensor(es)</span>
-</label>
-<label class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low border border-outline-variant/30 hover:bg-surface-container cursor-pointer transition-colors">
-<input checked="" class="w-4 h-4 rounded text-secondary accent-secondary" name="areas-comunes" type="checkbox" value="Seguridad 24/7">
-<span class="">Seguridad / Control Acceso</span>
-</label>
-<label class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low border border-outline-variant/30 hover:bg-surface-container cursor-pointer transition-colors">
-<input class="w-4 h-4 rounded text-secondary accent-secondary" name="areas-comunes" type="checkbox" value="Gimnasio">
-<span class="">Gimnasio</span>
-</label>
-<label class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low border border-outline-variant/30 hover:bg-surface-container cursor-pointer transition-colors">
-<input class="w-4 h-4 rounded text-secondary accent-secondary" name="areas-comunes" type="checkbox" value="Piscina / Jacuzzi">
-<span class="">Piscina / Jacuzzi</span>
-</label>
-<label class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low border border-outline-variant/30 hover:bg-surface-container cursor-pointer transition-colors">
-<input class="w-4 h-4 rounded text-secondary accent-secondary" name="areas-comunes" type="checkbox" value="Roof Top">
-<span class="">Terraza Común / Roof Top</span>
-</label>
-<label class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low border border-outline-variant/30 hover:bg-surface-container cursor-pointer transition-colors">
-<input class="w-4 h-4 rounded text-secondary accent-secondary" name="areas-comunes" type="checkbox" value="Paneles Solares">
-<span class="">Paneles Solares Comunes</span>
-</label>
-</div>
-</div>
-<div class="flex flex-col gap-1.5">
-<label class="font-label-md text-xs font-bold text-primary uppercase" for="e-desafios">Principales Expectativas o Desafíos Actuales:</label>
-<textarea class="p-3.5 rounded-xl bg-surface-container-low text-on-surface border border-outline-variant/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-secondary transition-all resize-none text-sm" id="e-desafios" placeholder="Ej. Reducción urgente de morosidad en pagos de cuotas, auditoría contable a la administración saliente y mantenimiento preventivo a la planta eléctrica..." rows="2"></textarea>
-</div>
-<div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-3">
-<span class="text-xs text-on-surface-variant flex items-center gap-1.5">
-<span class="material-symbols-outlined text-[16px] text-secondary">gavel</span>
-Cumplimiento formal Ley 5038 de Condominios y normas DGII/TSS.
-</span>
-<button class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg font-bold shadow-lg hover:bg-primary-container transition-all transform hover:-translate-y-0.5" type="submit">
-<span class="">Solicitar Propuesta y Auditoría para Junta de Vecinos</span>
-<span class="material-symbols-outlined text-[18px]">send</span>
-</button>
-</div>
-</form>
-<!-- Global Success Banner -->
-<div class="hidden p-5 mt-5 rounded-2xl bg-primary text-on-primary flex items-center gap-4 shadow-lg border border-secondary" id="form-success-banner">
-<span class="material-symbols-outlined text-secondary-fixed text-[36px] shrink-0">task_alt</span>
-<div class="flex flex-col">
-<span class="font-headline-sm text-base font-bold text-on-primary">Falta un paso: envía el mensaje en WhatsApp</span>
-<span class="text-xs text-surface-container-high">Abrimos WhatsApp con tus datos ya escritos. Pulsa Enviar para que nos lleguen y te respondemos en menos de 24 horas laborables. ¿No se abrió? <a class="underline font-bold" href="https://wa.me/18294554783?text=Hola%20Wise%20Services%20RD%2C%20te%20escribo%20desde%20wiseservicesrd.com." id="form-whatsapp-link" rel="noopener noreferrer" target="_blank">Abrir WhatsApp</a></span>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- BANNER DE CIERRE PERSUASIVO & PORTAL "MI CONDOMINIO" -->
-<section class="w-full py-space-xl bg-primary text-on-primary" id="portal-inquilinos">
-<div class="max-w-[1280px] mx-auto px-4 sm:px-margin">
-<div class="p-6 sm:p-10 rounded-3xl bg-primary-container flex flex-col md:flex-row items-center justify-between gap-space-lg border border-white/10 shadow-2xl">
-<div class="flex items-center gap-space-md">
-<div class="w-14 h-14 rounded-2xl bg-secondary flex items-center justify-center text-on-secondary shrink-0 shadow-lg">
-<span class="material-symbols-outlined text-[32px]">smartphone</span>
-</div>
-<div class="flex flex-col">
-<span class="font-label-caps text-secondary-fixed uppercase tracking-wider text-xs font-bold">Portal de Clientes · Próximamente</span>
-<h3 class="font-headline-lg text-xl sm:text-2xl font-bold text-on-primary">Plataforma "Mi Condominio"</h3>
-<p class="font-body-sm text-xs sm:text-sm text-surface-variant">Estamos desarrollando el acceso digital a estados de cuenta, transferencias, facturas y actas. Mientras tanto, recibes tus reportes directamente por WhatsApp y correo.</p>
-</div>
-</div>
-<div class="flex items-center gap-3 shrink-0 flex-wrap sm:flex-nowrap">
-<a class="inline-flex items-center gap-1.5 px-5 py-3 rounded-xl bg-surface-container-lowest text-primary font-label-lg text-label-lg font-bold hover:bg-surface-variant transition-colors shadow-md" href="https://wa.me/18294554783?text=Hola%20Wise%20Services%20RD%2C%20quiero%20recibir%20aviso%20cuando%20abra%20el%20portal%20Mi%20Condominio" target="_blank" rel="noopener noreferrer">
-<span class="material-symbols-outlined text-[18px] text-secondary">notifications</span>
-<span class="">Avísame cuando abra ↗</span>
-</a>
-<a class="inline-flex items-center gap-1.5 px-5 py-3 rounded-xl bg-secondary text-white font-label-lg text-label-lg font-bold hover:bg-secondary-container transition-colors shadow-md" href="https://wa.me/18294554783?text=Hola%20Wise%20Services%20RD%2C%20te%20escribo%20desde%20wiseservicesrd.com." rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined text-[18px]">chat</span>
-<span class="">Atención Rápida</span>
-</a>
-</div>
-</div>
-</div>
-</section>
-</div>
-<!-- Scripts de interactividad -->
-</main>
-<!-- BURBUJA FLOTANTE WHATSAPP -->
-<div class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 group flex items-center">
-  <!-- Tooltip on hover -->
-  <div class="mr-3 px-3 py-1.5 rounded-xl bg-primary text-white text-xs font-semibold shadow-xl border border-white/10 opacity-0 group-hover:opacity-100 transition-all pointer-events-none translate-x-2 group-hover:translate-x-0 hidden sm:block whitespace-nowrap">
-    ¿Conversamos por WhatsApp?
+<div class="sectores" role="region" aria-label="Sectores donde trabajamos">
+  <div class="track">
+    <p><span>Piantini</span><span>Naco</span><span>Evaristo Morales</span><span>Bella Vista</span><span>Serrallés</span><span>Paraíso</span><span>La Esperilla</span><span>Julieta Morales</span><span>Los Cacicazgos</span><span>Mirador Sur</span><span>Gazcue</span></p>
+    <p aria-hidden="true"><span>Piantini</span><span>Naco</span><span>Evaristo Morales</span><span>Bella Vista</span><span>Serrallés</span><span>Paraíso</span><span>La Esperilla</span><span>Julieta Morales</span><span>Los Cacicazgos</span><span>Mirador Sur</span><span>Gazcue</span></p>
   </div>
-  <!-- Circular Bubble -->
-  <a aria-label="Hablar por WhatsApp" class="relative flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] text-white shadow-[0_10px_25px_rgba(37,211,102,0.45)] hover:bg-[#20bd5a] hover:scale-110 active:scale-95 transition-all duration-300" href="https://wa.me/18294554783?text=Hola%20Wise%20Services,%20me%20gustar%C3%ADa%20asesor%C3%ADa%20para%20administrar%20mi%20apartamento%20o%20edificio" rel="noopener noreferrer" target="_blank">
-    <!-- Pulse ring -->
-    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#25D366] opacity-35 pointer-events-none"></span>
-    <svg class="w-7 h-7 fill-current relative z-10" viewBox="0 0 24 24">
+</div>
+
+<section class="mes" id="tu-mes">
+  <div class="wrap grid">
+    <div class="rv">
+      <p class="eyebrow">Sin perseguir a nadie</p>
+      <h2>Rentar no debería ser un segundo trabajo.</h2>
+      <ul class="pains">
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><s>El inquilino paga tarde o no paga.</s><b>Revisamos ingresos y referencias antes de firmar, y el cobro lo hacemos nosotros.</b></div></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span><div><s>Te llaman por cada avería.</s><b>Coordinamos la reparación y te mandamos fotos del antes y el después.</b></div></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/><circle cx="12" cy="12" r="10"/></svg></span><div><s>Vives fuera y dependes de favores.</s><b>Nosotros estamos aquí. Tú lo ves todo desde el celular.</b></div></li>
+      </ul>
+    </div>
+    <article class="stmt" aria-label="Ejemplo de estado de cuenta mensual">
+      <header><img src="/assets/images/logo-header.png" alt="" width="60" height="28"><small>Estado de cuenta · Diciembre</small></header>
+      <div class="row"><span>Renta cobrada al inquilino</span><span class="pos">+ RD$ 45,000</span></div>
+      <div class="row"><span>Cuota de mantenimiento de la torre</span><span class="neg">− RD$ 6,500</span></div>
+      <div class="row"><span>Reparación de llave del baño <span class="badge">3 fotos</span></span><span class="neg">− RD$ 1,800</span></div>
+      <div class="tot"><div><small>Depositado en tu cuenta*</small><strong data-count="36700">RD$ 36,700</strong></div><span class="badge">Pagado el día 5</span></div>
+      <p class="note">*Ejemplo ilustrativo. La comisión de administración se acuerda en tu cotización.</p>
+    </article>
+  </div>
+</section>
+
+<section class="pasos" id="como-funciona">
+  <div class="wrap">
+    <p class="eyebrow">Cómo funciona</p>
+    <h2>Tres pasos y te olvidas.</h2>
+    <div class="steps"><span class="steps-line" aria-hidden="true"><i></i></span>
+      <div class="step rv"><h3>Hablamos y vemos tu apartamento</h3><p>Me escribes, visitamos el inmueble, hacemos un inventario con fotos y te enviamos una cotización a la medida.</p></div>
+      <div class="step rv"><h3>Lo preparamos y buscamos inquilino</h3><p>Lo publicamos, enseñamos el apartamento, revisamos a cada interesado y firmamos un contrato de un año o más.</p></div>
+      <div class="step rv"><h3>Cobramos y te depositamos</h3><p>Cada mes cobramos, pagamos lo de la torre y te transferimos el resto, aquí o en el exterior, con tu estado de cuenta.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="hace" id="que-hacemos">
+  <div class="wrap grid">
+    <figure class="clip"><img src="/assets/images/tecnico-900.webp" alt="Técnico reparando un aire acondicionado en un apartamento" width="900" height="502" loading="lazy"></figure>
+    <div>
+      <p class="eyebrow">Qué hacemos por ti</p>
+      <h2>Todo lo que hoy te quita tiempo.</h2>
+      <ul class="list6">
+        <li><b>Buscamos al inquilino</b><span>Y lo revisamos: ingresos, trabajo y referencias.</span></li>
+        <li><b>Hacemos el contrato</b><span>Con fiador, depósito e inventario firmado.</span></li>
+        <li><b>Cobramos y te depositamos</b><span>En tu cuenta de aquí o de afuera, a tiempo.</span></li>
+        <li><b>Resolvemos averías</b><span>Plomería, electricidad, aires y pintura, con tu aprobación y fotos.</span></li>
+        <li><b>Pagamos la cuota de la torre</b><span>Y te representamos ante la administración del edificio.</span></li>
+        <li><b>Te reportamos cada mes</b><span>Estado de cuenta, facturas y fotos en tu WhatsApp o correo.</span></li>
+      </ul>
+      <p class="quote-note">Cotización a la medida después de ver tu apartamento, sin compromiso.</p>
+    </div>
+  </div>
+</section>
+
+<section class="manif" aria-label="Nuestra promesa">
+  <div class="wrap"><p class="big">Mientras tú vives tu vida, aquí o afuera, tu apartamento sigue produciendo. <em>Del resto nos encargamos nosotros.</em></p></div>
+</section>
+
+<section class="quien" id="quien">
+  <div class="wrap grid">
+    <figure class="clip"><img src="/assets/images/howard-luna.webp?v=5" alt="Howard Luna, fundador de Wise Services RD" width="600" height="837" loading="lazy"></figure>
+    <div class="rv">
+      <p class="eyebrow" style="color:var(--sun)">Quién está detrás</p>
+      <h2>Soy Howard Luna, y tu apartamento queda a mi cargo.</h2>
+      <p>Trabajo en bienes raíces en Santo Domingo como asesor de Alveare Realty. Fundé Wise Services en 2024 para que los dueños de apartamentos, vivan aquí o fuera, cobren su renta sin estar pendientes de todo.</p>
+      <p>Aquí no hablas con un call center: tienes mi WhatsApp directo y recibes tu estado de cuenta todos los meses.</p>
+      <p class="sig">Howard Luna · Fundador</p>
+      <div class="links">
+        <a class="btn btn-wa" href="https://wa.me/18294554783?text=Hola%20Howard%2C%20quiero%20informaci%C3%B3n%20para%20administrar%20mi%20apartamento." target="_blank" rel="noopener"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24">
       <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.275.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.115.548 4.102 1.509 5.833l-1.609 5.875 6.027-1.581c1.674.912 3.585 1.433 5.617 1.433 6.627 0 12-5.373 12-12s-5.373-12-12-12z"/>
-    </svg>
-  </a>
-</div>
-<!-- FOOTER -->
-<footer class="w-full bg-primary text-on-primary pt-space-2xl pb-space-xl border-t border-white/5">
-<div class="max-w-[1280px] mx-auto px-4 sm:px-margin">
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-xl pb-space-xl">
-<!-- Info Marca -->
-<div class="flex flex-col gap-space-md">
-<div class="flex items-center gap-space-md"><img alt="Wise Services RD" class="h-9 sm:h-10 w-auto object-contain" src="assets/images/logo-footer.png"></div>
-<p class="font-body-sm text-xs text-on-primary-container leading-relaxed">
-            Administración integral de alquileres residenciales y gestión operativa de condominios en Santo Domingo. Cuidamos tu patrimonio inmobiliario con transparencia y orden.
-          </p>
-<div class="flex flex-wrap items-center gap-2 pt-1">
-<a aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center text-secondary-fixed hover:bg-secondary hover:text-white transition-colors" href="https://wa.me/18294554783?text=Hola%20Wise%20Services%20RD%2C%20te%20escribo%20desde%20wiseservicesrd.com." target="_blank">
-<span class="material-symbols-outlined text-[18px]">chat</span>
-</a>
-<a aria-label="Teléfono" class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center text-white hover:bg-secondary transition-colors" href="tel:8294554783">
-<span class="material-symbols-outlined text-[18px]">call</span>
-</a>
-<a aria-label="Email" class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center text-white hover:bg-secondary transition-colors" href="mailto:info@wiseservicesrd.com">
-<span class="material-symbols-outlined text-[18px]">mail</span>
-</a>
-<a aria-label="Instagram de Wise Services RD" class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center text-white hover:bg-secondary transition-colors" href="https://www.instagram.com/wiseservicesrd/" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" width="18" height="18" class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
-<a aria-label="Facebook de Wise Services RD" class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center text-white hover:bg-secondary transition-colors" href="https://www.facebook.com/wiseservicesrd/" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" width="18" height="18" class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.5V10H7v4h2.5v8h4v-8h3l.5-4h-3.5V8.6c0-.4.2-.6.5-.6z"/></svg></a>
-<a aria-label="TikTok de Wise Services RD" class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center text-white hover:bg-secondary transition-colors" href="https://www.tiktok.com/@wiseservicesrd" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" width="18" height="18" class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 0 1-2.6 2.5 2.6 2.6 0 0 1-2.6-2.6c0-1.7 1.7-3 3.4-2.5V9.7c-3.5-.5-6.5 2.2-6.5 5.6 0 3.3 2.8 5.7 5.7 5.7 3.1 0 5.7-2.6 5.7-5.7V9a7.4 7.4 0 0 0 4.3 1.4V7.3s-1.9.1-3.2-1.5z"/></svg></a>
-<a aria-label="LinkedIn de Wise Services RD" class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center text-white hover:bg-secondary transition-colors" href="https://www.linkedin.com/company/wiseservicesrd/" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" width="18" height="18" class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="currentColor"><path d="M5 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
-</div>
-</div>
-<!-- Enlaces Rápidos -->
-<div class="flex flex-col gap-space-md">
-<h4 class="font-headline-sm text-sm font-bold text-on-primary uppercase tracking-wider text-secondary-fixed">Navegación</h4>
-<ul class="flex flex-col gap-2 font-body-sm text-xs text-on-primary-container">
-<li class=""><a class="hover:text-on-primary transition-colors" href="#hero">Propietarios / Rentas</a></li>
-<li class=""><a class="hover:text-on-primary transition-colors" href="#realidad-rentar">La Realidad de Rentar en SD</a></li>
-<li class=""><a class="hover:text-on-primary transition-colors" href="#como-funciona">Cómo Funciona</a></li>
-<li class=""><a class="hover:text-on-primary transition-colors" href="#pacto-rendimiento">Pacto de Rendimiento</a></li>
-<li class=""><a class="hover:text-on-primary transition-colors" href="#portal-inquilinos">Portal Clientes</a></li>
-<li class=""><a class="hover:text-on-primary transition-colors font-semibold text-secondary-fixed" href="guia-administracion-condominios-ley-50-38/">Guía Ley 50-38 y DGII/TSS</a></li>
-<li class=""><a class="hover:text-on-primary transition-colors font-semibold text-secondary-fixed" href="guia-rentar-apartamento-santo-domingo-desde-el-exterior/">Guía: Rentar desde el Exterior</a></li>
-</ul>
-</div>
-<!-- Servicios -->
-<div class="flex flex-col gap-space-md">
-<h4 class="font-headline-sm text-sm font-bold text-on-primary uppercase tracking-wider text-secondary-fixed">Servicios Principales</h4>
-<ul class="flex flex-col gap-2 font-body-sm text-xs text-on-primary-container">
-<li class=""><span class="hover:text-on-primary transition-colors">Property Management Larga Duración</span></li>
-<li class=""><span class="hover:text-on-primary transition-colors">Cobro Mensual y Dispersión Int'l</span></li>
-<li class=""><span class="hover:text-on-primary transition-colors">Inspecciones con Reportes Fotográficos</span></li>
-<li class=""><span class="hover:text-on-primary transition-colors">Representación en Asambleas de Torre</span></li>
-<li class=""><span class="hover:text-on-primary transition-colors">Administración Integral de Torres Ley 5038</span></li>
-</ul>
-</div>
-<!-- Contacto Santo Domingo -->
-<div class="flex flex-col gap-space-md">
-<h4 class="font-headline-sm text-sm font-bold text-on-primary uppercase tracking-wider text-secondary-fixed">Contacto</h4>
-<div class="flex flex-col gap-2 font-body-sm text-xs text-on-primary-container">
-<p class="flex items-start gap-2">
-<span class="material-symbols-outlined text-[16px] text-secondary-fixed shrink-0 mt-0.5">pin_drop</span>
-<span class="">Servicio en Distrito Nacional, República Dominicana</span>
-</p>
-<p class="flex items-center gap-2">
-<span class="material-symbols-outlined text-[16px] text-secondary-fixed shrink-0">call</span>
-<span class="">+1 (829) 455-4783 (WhatsApp y llamadas)</span>
-</p>
-<p class="flex items-center gap-2">
-<span class="material-symbols-outlined text-[16px] text-secondary-fixed shrink-0">chat</span>
-<span class="">WhatsApp: +1 (829) 455-4783</span>
-</p>
-<p class="flex items-center gap-2">
-<span class="material-symbols-outlined text-[16px] text-secondary-fixed shrink-0">outgoing_mail</span>
-<span class="">info@wiseservicesrd.com</span>
-</p>
-<p class="flex items-center gap-2">
-<span class="material-symbols-outlined text-[16px] text-secondary-fixed shrink-0">schedule</span>
-<span class="">Emergencias y Soporte Técnico: 24/7</span>
-</p>
-</div>
-</div>
-</div>
-<!-- Footer Bottom -->
-<div class="pt-6 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-on-primary-container">
-<p class="">© 2026 Wise Services RD · Wise Services, S.R.L. · RNC 1-33-11379-1 — Dirigido por <a class="underline underline-offset-2 hover:text-on-primary transition-colors" href="https://howardluna.com/wiseservices/" target="_blank" rel="noopener">Howard Luna</a>. Santo Domingo, República Dominicana. Diseño web: <a class="underline underline-offset-2 hover:text-on-primary transition-colors" href="https://isapromord.com/?ref=wiseservicesrd" target="_blank" rel="noopener">ISAPromoRD</a></p>
-<div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
-<a class="hover:text-on-primary transition-colors" href="terminos/">Términos de Servicio</a>
-<a class="hover:text-on-primary transition-colors" href="privacidad/">Política de Privacidad</a>
-</div>
-</div>
-</div>
+    </svg>Hablemos</a>
+        <a class="link-arrow" href="https://howardluna.com/wiseservices/">Conóceme mejor</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="caminos" id="mas">
+  <div class="wrap">
+    <p class="eyebrow">También te puede servir</p>
+    <h2>¿Buscas algo más?</h2>
+    <div class="cards">
+      <a class="card" href="/torres/">
+        <img src="/assets/images/torre-900.webp" alt="" width="900" height="502" loading="lazy">
+        <small>Para juntas y administradores</small>
+        <b>Administración de torres</b>
+        <span>Cuotas, mantenimiento, asambleas y Ley 5038 para el edificio completo.</span>
+      </a>
+      <a class="card" href="/guia-rentar-apartamento-santo-domingo-desde-el-exterior/">
+        <img src="/assets/images/apto-900.webp" alt="" width="900" height="502" loading="lazy">
+        <small>Guía</small>
+        <b>Rentar tu apartamento si vives fuera</b>
+        <span>Poder notarial, depósito, impuestos y cobro a distancia.</span>
+      </a>
+      <a class="card plain" href="/guia-administracion-condominios-ley-50-38/">
+        <small>Guía</small>
+        <b>Ley 5038 de condominios, explicada</b>
+        <span>Qué exige la ley a la torre: DGII, TSS, asambleas y cuotas.</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="preguntas">
+  <div class="wrap grid">
+    <div><p class="eyebrow">Preguntas</p><h2>Lo que más nos preguntan.</h2></div>
+    <div>
+      <details><summary>¿Qué incluye la administración de apartamentos de larga duración de Wise Services RD en Santo Domingo?</summary><p>Incluye auditoría inicial del inmueble, depuración rigurosa de inquilinos, contratos de alquiler blindados, gestión de cobro mensual y dispersión puntual a cuentas locales o internacionales, mantenimiento preventivo y correctivo 24/7 con reportes fotográficos y representación ante la junta de condominio.</p></details>
+      <details><summary>¿Wise Services RD administra condominios y torres completas bajo la Ley 50-38 en República Dominicana?</summary><p>Sí. Gestionamos torres residenciales y condominios en Santo Domingo cumpliendo formalmente con la Ley 50-38 de Condominios, incluyendo control de morosidad, contabilidad transparente, registro y cumplimiento ante la DGII (RNC) y la TSS para empleados del edificio, así como supervisión de planta eléctrica full, gas común y ascensores.</p></details>
+      <details><summary>¿En qué sectores de Santo Domingo opera Wise Services RD?</summary><p>Servicio en Distrito Nacional, República Dominicana.</p></details>
+      <details><summary>¿Puedo supervisar mi apartamento o condominio si vivo en el extranjero (EE.UU. o Europa)?</summary><p>Sí. Nuestro servicio está diseñado para propietarios locales y de la diáspora o inversionistas extranjeros. Recibes reportes fotográficos de inspecciones, transferencias puntuales de renta y estados de cuenta, facturas y actas enviados de forma periódica.</p></details>
+      <details><summary>¿Cómo puedo solicitar una propuesta o auditoría para mi apartamento o junta de vecinos?</summary><p>Puedes solicitar una propuesta personalizada en menos de 24 horas escribiendo por WhatsApp al +1 (829) 455-4783, enviando un correo a info@wiseservicesrd.com o completando el formulario en wiseservicesrd.com.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contacto" id="contacto">
+  <div class="wrap grid">
+    <div class="rv">
+      <p class="eyebrow">Contacto</p>
+      <h2>Cuéntame de tu apartamento.</h2>
+      <p class="sub">Llena esto y se abre WhatsApp con tu mensaje listo. Te respondo en menos de 24 horas.</p>
+      <div class="direct">
+        <a href="https://wa.me/18294554783?text=Hola%20Howard%2C%20quiero%20informaci%C3%B3n%20para%20administrar%20mi%20apartamento." target="_blank" rel="noopener">WhatsApp: 829-455-4783</a>
+        <a href="mailto:info@wiseservicesrd.com">info@wiseservicesrd.com</a>
+        <span>Distrito Nacional, Santo Domingo</span>
+      </div>
+    </div>
+    <form class="lead" id="form-lead" novalidate>
+      <label>Tu nombre<input name="nombre" autocomplete="name" required></label>
+      <div class="two">
+        <label>Tu WhatsApp<input name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="809 000 0000" required></label>
+        <label>¿Qué quieres administrar?<select name="tipo">
+          <option selected>Un apartamento</option>
+          <option>Varios apartamentos</option>
+          <option>Una torre completa</option>
+        </select></label>
+      </div>
+      <label>Sector<input name="sector" placeholder="Ej.: Piantini, Naco, Evaristo Morales"></label>
+      <label>Algo más que debamos saber (opcional)<textarea name="nota" rows="3"></textarea></label>
+      <button class="btn btn-orange" type="submit">Enviar por WhatsApp</button>
+      <p class="ok" id="form-ok" role="status">Listo. Si WhatsApp no se abrió, <a id="form-wa" href="https://wa.me/18294554783?text=Hola%20Howard%2C%20quiero%20informaci%C3%B3n%20para%20administrar%20mi%20apartamento." target="_blank" rel="noopener">toca aquí</a>.</p>
+      <p class="fine">Tus datos solo se usan para responderte.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <img class="logo" src="/assets/images/logo-footer.png" alt="Wise Services RD" width="94" height="44" loading="lazy">
+        <p>Administración de apartamentos en alquiler y de torres residenciales en Santo Domingo.</p>
+        <div class="soc"><a href="https://www.instagram.com/wiseservicesrd/" target="_blank" rel="noopener" aria-label="Instagram de Wise Services RD"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/wiseservicesrd/" target="_blank" rel="noopener" aria-label="Facebook de Wise Services RD"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.5V10H7v4h2.5v8h4v-8h3l.5-4h-3.5V8.6c0-.4.2-.6.5-.6z"/></svg></a><a href="https://www.tiktok.com/@wiseservicesrd" target="_blank" rel="noopener" aria-label="TikTok de Wise Services RD"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 0 1-2.6 2.5 2.6 2.6 0 0 1-2.6-2.6c0-1.7 1.7-3 3.4-2.5V9.7c-3.5-.5-6.5 2.2-6.5 5.6 0 3.3 2.8 5.7 5.7 5.7 3.1 0 5.7-2.6 5.7-5.7V9a7.4 7.4 0 0 0 4.3 1.4V7.3s-1.9.1-3.2-1.5z"/></svg></a><a href="https://www.linkedin.com/company/wiseservicesrd/" target="_blank" rel="noopener" aria-label="LinkedIn de Wise Services RD"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M5 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a></div>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <ul><li><a href="/#que-hacemos">Administración de apartamentos</a></li><li><a href="/torres/">Administración de torres</a></li><li><a href="/guia-rentar-apartamento-santo-domingo-desde-el-exterior/">Guía: rentar desde el exterior</a></li><li><a href="/guia-administracion-condominios-ley-50-38/">Guía: Ley 5038</a></li></ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul><li><a href="https://wa.me/18294554783?text=Hola%20Howard%2C%20quiero%20informaci%C3%B3n%20para%20administrar%20mi%20apartamento." target="_blank" rel="noopener">WhatsApp 829-455-4783</a></li><li><a href="mailto:info@wiseservicesrd.com">info@wiseservicesrd.com</a></li><li><a href="https://howardluna.com/wiseservices/">Howard Luna, fundador</a></li></ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Wise Services, S.R.L. · RNC 1-33-11379-1</span>
+      <span><a href="/privacidad/">Privacidad</a> · <a href="/terminos/">Términos</a> · Web por <a href="https://isapromord.com/?ref=wiseservicesrd">ISAPromoRD</a></span>
+    </div>
+  </div>
 </footer>
 
-
-
-
-
-  
-
-
-  <!-- SCRIPTS CENTRALIZADOS DE INTERACTIVIDAD & CALCULADORA -->
-  <script>
-    // 1. SIMULADOR DE ESCENARIOS (HERO)
-    let currentScenario = 0;
-    const totalScenarios = 3;
-    let scenarioTimer = null;
-
-    function updateScenarioUI(index) {
-      currentScenario = index;
-      for (let i = 1; i <= totalScenarios; i++) {
-        const panel = document.getElementById(`panel-scenario-${i}`);
-        const tab = document.getElementById(`tab-scenario-${i}`);
-        const progress = document.getElementById(`progress-scenario-${i}`);
-
-        if (i - 1 === index) {
-          if (panel) {
-            panel.classList.remove('opacity-0', 'pointer-events-none');
-            panel.classList.add('opacity-100');
-          }
-          if (tab) {
-            tab.classList.remove('opacity-75', 'bg-white/5');
-            tab.classList.add('bg-white/20', 'ring-1', 'ring-secondary');
-          }
-          if (progress) {
-            progress.classList.remove('scenario-progress-active');
-            void progress.offsetWidth; // trigger reflow
-            progress.classList.add('scenario-progress-active');
-            progress.style.width = '';
-          }
-        } else {
-          if (panel) {
-            panel.classList.remove('opacity-100');
-            panel.classList.add('opacity-0', 'pointer-events-none');
-          }
-          if (tab) {
-            tab.classList.add('opacity-75', 'bg-white/5');
-            tab.classList.remove('bg-white/20', 'ring-1', 'ring-secondary');
-          }
-          if (progress) {
-            progress.classList.remove('scenario-progress-active');
-            progress.style.width = '0%';
-          }
-        }
-      }
-    }
-
-    function startScenarioLoop() {
-      if (scenarioTimer) clearInterval(scenarioTimer);
-      scenarioTimer = setInterval(() => {
-        const next = (currentScenario + 1) % totalScenarios;
-        updateScenarioUI(next);
-      }, 5000);
-    }
-
-    function setScenario(index) {
-      updateScenarioUI(index);
-      startScenarioLoop();
-    }
-
-    function nextScenario() {
-      const next = (currentScenario + 1) % totalScenarios;
-      setScenario(next);
-    }
-
-    function prevScenario() {
-      const prev = (currentScenario - 1 + totalScenarios) % totalScenarios;
-      setScenario(prev);
-    }
-
-    // 2. CALCULADORA INTERACTIVA DE RENTA
-    const slider = document.getElementById('rent-range-slider');
-    const sliderValDisplay = document.getElementById('slider-val-display');
-    const sliderDopDisplay = document.getElementById('slider-dop-display');
-    const calcRentAnnual = document.getElementById('calc-rent-annual');
-    const calcFeeMonthly = document.getElementById('calc-fee-monthly');
-    const calcNetMonthly = document.getElementById('calc-net-monthly');
-    const calcHoursSaved = document.getElementById('calc-hours-saved');
-
-    function updateCalculator(val) {
-      const monthly = parseInt(val, 10);
-      const annual = monthly * 12;
-      const fee = Math.round(monthly * 0.10);
-      const net = monthly - fee;
-      const dop = Math.round(monthly * 60);
-
-      if (sliderValDisplay) sliderValDisplay.textContent = `US$ ${monthly.toLocaleString()}`;
-      if (sliderDopDisplay) sliderDopDisplay.textContent = `≈ RD$ ${dop.toLocaleString()} / mes`;
-      if (calcRentAnnual) calcRentAnnual.textContent = `US$ ${annual.toLocaleString()}`;
-      if (calcFeeMonthly) calcFeeMonthly.innerHTML = `US$ ${fee.toLocaleString()} <span class="text-xs font-normal text-white">/mes</span>`;
-      if (calcNetMonthly) calcNetMonthly.innerHTML = `US$ ${net.toLocaleString()} <span class="text-xs font-normal text-white">/mes</span>`;
-      if (calcHoursSaved) calcHoursSaved.textContent = `~${monthly >= 2000 ? 180 : 144} horas`;
-    }
-
-    if (slider) {
-      slider.addEventListener('input', (e) => {
-        updateCalculator(e.target.value);
-      });
-      // Inicializar con valor default
-      updateCalculator(slider.value);
-    }
-
-    function applyCalculatorValue() {
-      const val = slider ? parseInt(slider.value, 10) : 1500;
-      selectQuoteTab('propietario');
-      const canonSelect = document.getElementById('p-canon');
-      if (canonSelect) {
-        if (val <= 1000) {
-          canonSelect.value = 'rango-1';
-        } else if (val <= 1600) {
-          canonSelect.value = 'rango-2';
-        } else if (val <= 2500) {
-          canonSelect.value = 'rango-3';
-        } else {
-          canonSelect.value = 'rango-4';
-        }
-      }
-      const formProp = document.getElementById('form-propietario');
-      if (formProp) {
-        formProp.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        const nombreInput = document.getElementById('p-nombre');
-        if (nombreInput) nombreInput.focus();
-      }
-    }
-
-    // 3. TABS DE SERVICIOS Y COTIZADOR
-    function switchMainServiceScope(scope) {
-      const propPanel = document.getElementById('panel-scope-propietario');
-      const edifPanel = document.getElementById('panel-scope-edificio');
-      const propBtn = document.getElementById('btn-scope-propietario');
-      const edifBtn = document.getElementById('btn-scope-edificio');
-
-      if (scope === 'propietario') {
-        if (propPanel) propPanel.classList.remove('hidden');
-        if (edifPanel) edifPanel.classList.add('hidden');
-        if (propBtn) propBtn.className = 'px-4 py-2 rounded-lg font-label-md text-label-md font-bold transition-all bg-primary text-on-primary shadow-sm';
-        if (edifBtn) edifBtn.className = 'px-4 py-2 rounded-lg font-label-md text-label-md font-bold transition-all text-on-surface-variant hover:text-primary';
-      } else {
-        if (propPanel) propPanel.classList.add('hidden');
-        if (edifPanel) edifPanel.classList.remove('hidden');
-        if (propBtn) propBtn.className = 'px-4 py-2 rounded-lg font-label-md text-label-md font-bold transition-all text-on-surface-variant hover:text-primary';
-        if (edifBtn) edifBtn.className = 'px-4 py-2 rounded-lg font-label-md text-label-md font-bold transition-all bg-primary text-on-primary shadow-sm';
-      }
-    }
-
-    function selectQuoteTab(tabName) {
-      const propForm = document.getElementById('form-propietario');
-      const edifForm = document.getElementById('form-edificio');
-      const propTabBtn = document.getElementById('quote-tab-propietario');
-      const edifTabBtn = document.getElementById('quote-tab-edificio');
-
-      if (tabName === 'propietario') {
-        if (propForm) propForm.classList.remove('hidden');
-        if (edifForm) edifForm.classList.add('hidden');
-        if (propTabBtn) propTabBtn.className = 'flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-label-lg text-label-lg font-bold transition-all bg-primary text-on-primary shadow-sm';
-        if (edifTabBtn) edifTabBtn.className = 'flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-label-lg text-label-lg font-bold transition-all text-on-surface-variant hover:text-primary hover:bg-surface-container';
-      } else {
-        if (propForm) propForm.classList.add('hidden');
-        if (edifForm) edifForm.classList.remove('hidden');
-        if (propTabBtn) propTabBtn.className = 'flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-label-lg text-label-lg font-bold transition-all text-on-surface-variant hover:text-primary hover:bg-surface-container';
-        if (edifTabBtn) edifTabBtn.className = 'flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-label-lg text-label-lg font-bold transition-all bg-primary text-on-primary shadow-sm';
-      }
-    }
-
-    // Arma un mensaje con lo que escribió el visitante y lo abre en WhatsApp
-    function handleFormSubmit(type) {
-      const form = document.getElementById('form-' + type);
-      const lines = [type === 'propietario' ? 'Hola Wise Services RD, quiero una propuesta para administrar mi inmueble.' : 'Hola Wise Services RD, quiero una propuesta para nuestro edificio.'];
-      form.querySelectorAll('label[for]').forEach(label => {
-        const field = document.getElementById(label.htmlFor);
-        let value = field.value.trim();
-        if (!value) return;
-        if (field.tagName === 'SELECT') value = field.options[field.selectedIndex].text;
-        if (field.id === 'p-telefono') {
-          const code = document.getElementById('p-cod-pais');
-          value = code.options[code.selectedIndex].text + ' ' + value;
-        }
-        lines.push(label.textContent.replace(/[*:]/g, '').trim() + ': ' + value);
-      });
-      const checked = [...form.querySelectorAll('input[type=checkbox]:checked')].map(c => c.value);
-      if (checked.length) lines.push((type === 'propietario' ? 'Servicios: ' : 'Áreas comunes: ') + checked.join(', '));
-      const url = 'https://wa.me/18294554783?text=' + encodeURIComponent(lines.join('\n'));
-      if (window.gtag) window.gtag('event', 'generate_lead', { form: type });
-      window.open(url, '_blank', 'noopener');
-      document.getElementById('form-whatsapp-link').href = url;
-      const banner = document.getElementById('form-success-banner');
-      banner.classList.remove('hidden');
-      setTimeout(() => banner.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 100);
-    }
-
-    // 4. ANIMACIÓN DE CONTADORES NUMÉRICOS
-    function initCounters() {
-      const counters = document.querySelectorAll('.counter-number');
-      const observer = new IntersectionObserver((entries, obs) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            const el = entry.target;
-            const target = parseFloat(el.getAttribute('data-target'));
-            const prefix = el.getAttribute('data-prefix') || '';
-            const suffix = el.getAttribute('data-suffix') || '';
-            const decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
-            const duration = 1800;
-            const startTime = performance.now();
-
-            function update(now) {
-              const elapsed = now - startTime;
-              const progress = Math.min(elapsed / duration, 1);
-              const easeOut = 1 - Math.pow(1 - progress, 3);
-              const val = (target * easeOut).toFixed(decimals);
-              el.textContent = `${prefix}${val}${suffix}`;
-              if (progress < 1) {
-                requestAnimationFrame(update);
-              } else {
-                el.textContent = `${prefix}${target}${suffix}`;
-              }
-            }
-            requestAnimationFrame(update);
-            obs.unobserve(el);
-          }
-        });
-      }, { threshold: 0.15 });
-
-      counters.forEach(c => observer.observe(c));
-    }
-
-    // INICIALIZACIÓN GLOBAL
-    document.addEventListener('DOMContentLoaded', () => {
-      startScenarioLoop();
-      initCounters();
-    });
-  </script>
-
-
-<script id="video-autoplay-helper">
-  document.addEventListener('DOMContentLoaded', function() {
-    const v = document.getElementById('heroVideo');
-    if (v) {
-      v.muted = true;
-      v.play().catch(function(err) {
-        console.warn('Autoplay waiting for touch/click:', err);
-        const resumePlay = function() {
-          v.play();
-          window.removeEventListener('click', resumePlay);
-          window.removeEventListener('touchstart', resumePlay);
-        };
-        window.addEventListener('click', resumePlay, { once: true });
-        window.addEventListener('touchstart', resumePlay, { once: true });
-      });
-    }
-  });
-</script>
-
-
+<a class="wa-float" href="https://wa.me/18294554783?text=Hola%20Howard%2C%20quiero%20informaci%C3%B3n%20para%20administrar%20mi%20apartamento." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.275.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.115.548 4.102 1.509 5.833l-1.609 5.875 6.027-1.581c1.674.912 3.585 1.433 5.617 1.433 6.627 0 12-5.373 12-12s-5.373-12-12-12z"/>
+    </svg></a>
 
 <script>
-  // HIGH-END COMMERCIAL MOTION ENGINE
-  document.addEventListener('DOMContentLoaded', () => {
-    // 1. Lenis Smooth Scroll
-    if (typeof Lenis !== 'undefined') {
-      const lenis = new Lenis({
-        lerp: 0.08,
-        smoothWheel: true,
-        syncTouch: false
-      });
-
-      // Synchronize Lenis with GSAP ScrollTrigger if available
-      if (typeof ScrollTrigger !== 'undefined') {
-        lenis.on('scroll', ScrollTrigger.update);
-        gsap.ticker.add((t) => lenis.raf(t * 1000));
-        gsap.ticker.lagSmoothing(0);
-      }
-
-      // Smooth progress bar update on scroll
-      const prog = document.getElementById('progressBar');
-      lenis.on('scroll', (e) => {
-        if (prog) {
-          const totalScroll = document.documentElement.scrollHeight - window.innerHeight;
-          const currentScroll = window.scrollY;
-          const pct = Math.min(Math.max(currentScroll / totalScroll, 0), 1);
-          prog.style.transform = `scaleX(${pct})`;
-        }
-      });
-
-      // Smooth anchor click jumps
-      document.querySelectorAll('a[href^="#"]').forEach(a => {
-        a.addEventListener('click', function(e) {
-          const id = this.getAttribute('href');
-          if (id && id.length > 1) {
-            const target = document.querySelector(id);
-            if (target) {
-              e.preventDefault();
-              lenis.scrollTo(target, { offset: -85, duration: 1.2 });
-            }
-          }
-        });
-      });
-    }
-
-    // 2. Interactive Spotlight Cursor Follow on Cards
-    const glassCards = document.querySelectorAll('.luxury-glass-card, .luxury-card');
-    glassCards.forEach(c => {
-      c.addEventListener('mousemove', (e) => {
-        const r = c.getBoundingClientRect();
-        c.style.setProperty('--mouse-x', `${e.clientX - r.left}px`);
-        c.style.setProperty('--mouse-y', `${e.clientY - r.top}px`);
-      });
-    });
-
-    // 3. Staggered Entrance Reveal with IntersectionObserver
-    const revealItems = document.querySelectorAll('.scroll-reveal-item, .pro-reveal, section > div');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-in-view');
-        }
-      });
-    }, { threshold: 0.12 });
-
-    revealItems.forEach(item => {
-      item.classList.add('scroll-reveal-item');
-      observer.observe(item);
-    });
+(function(){
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.2}):null;
+  document.querySelectorAll('.rv,.stmt').forEach(function(el){io?io.observe(el):el.classList.add('in');});
+  var f=document.getElementById('form-lead');
+  if(f)f.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    if(!f.nombre.value.trim()||!f.whatsapp.value.trim()){(f.nombre.value.trim()?f.whatsapp:f.nombre).focus();return;}
+    var L=['Hola Wise Services RD, quiero una cotización.','Nombre: '+f.nombre.value.trim(),'WhatsApp: '+f.whatsapp.value.trim(),'Quiero administrar: '+f.tipo.value];
+    if(f.sector.value.trim())L.push('Sector: '+f.sector.value.trim());
+    if(f.nota.value.trim())L.push('Nota: '+f.nota.value.trim());
+    var u='https://wa.me/18294554783?text='+encodeURIComponent(L.join('\n'));
+    if(window.gtag)gtag('event','generate_lead',{form:'home'});
+    window.open(u,'_blank','noopener');
+    document.getElementById('form-wa').href=u;document.getElementById('form-ok').classList.add('show');
   });
+})();
 </script>
-
+<script defer src="/assets/vendor/gsap.min.js"></script>
+<script defer src="/assets/vendor/ScrollTrigger.min.js"></script>
+<script>if(matchMedia('(hover: hover) and (pointer: fine)').matches)document.write('<script defer src="/assets/vendor/lenis.min.js"><\/script>')</script>
+<script defer src="/assets/motion.js?v=3"></script>
 <script defer src="/assets/analytics.js"></script>
 </body></html>
